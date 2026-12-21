@@ -291,15 +291,15 @@ export const experiences: Experience[] = [
     ]
   },
   {
-    period: 'Feb 2023 — Mar 2025',
+    period: 'Feb 2023 — Current',
     role: 'Web Administrator / Developer Programmer',
     company: 'Resonate Business Ignition, Australia',
     description:
-      'Managed and updated the company website and client websites with necessary information, content updates and development support.',
+      'I manage Resonate’s website and provide development support for client websites.',
     points: [
-      'Maintained and updated company and client websites',
-      'Worked on website content, layout updates and improvements',
-      'Supported business-focused web development and administration tasks'
+      'Maintain and update company and client websites',
+      'Update website content and improve page layouts',
+      'Support web development and administration tasks'
     ]
   },
   {
