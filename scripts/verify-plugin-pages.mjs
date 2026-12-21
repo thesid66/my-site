@@ -31,6 +31,18 @@ for (const screenshot of ['converter', 'settings']) {
 }
 assert.match(html, /href="\/#projects"/, 'Portfolio projects link is missing')
 
+const facebookShare = html.match(/href="(https:\/\/www\.facebook\.com\/sharer\/sharer\.php\?[^"]+)"/)
+assert.ok(facebookShare, 'Rupanta Facebook share link is missing')
+assert.equal(
+  new URL(facebookShare[1]).searchParams.get('u'),
+  'https://gautamsiddhartha.com.np/plugins/rupanta-media-converter/?utm_source=facebook&utm_medium=social&utm_campaign=rupanta_plugin',
+  'Facebook share link must pass the full tagged Rupanta URL'
+)
+assert.ok(
+  html.includes('property="og:url" content="https://gautamsiddhartha.com.np/plugins/rupanta-media-converter/"'),
+  'Rupanta Open Graph URL must remain clean'
+)
+
 const guideRoute = '/guides/convert-images-to-webp-wordpress/'
 const guideCanonical = `https://gautamsiddhartha.com.np${guideRoute}`
 assert.ok(html.includes(`href="${guideRoute}"`), 'Rupanta landing page does not link to the WebP guide')

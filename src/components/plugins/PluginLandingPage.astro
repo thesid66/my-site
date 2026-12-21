@@ -12,6 +12,11 @@ type Props = {
 }
 
 const { plugin } = Astro.props
+const facebookShareUrl = plugin.slug === 'rupanta-media-converter'
+  ? `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(
+      `${plugin.canonical}?utm_source=facebook&utm_medium=social&utm_campaign=rupanta_plugin`
+    )}`
+  : undefined
 ---
 
 <PluginHeader plugin={plugin} />
@@ -51,6 +56,18 @@ const { plugin } = Astro.props
               class="inline-flex min-h-12 items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white transition hover:border-[#F08252] hover:text-[#F08252]"
             >
               {plugin.sourceLabel ?? 'View source'}
+            </a>
+          )
+        }
+        {
+          facebookShareUrl && (
+            <a
+              href={facebookShareUrl}
+              target="_blank"
+              rel="noreferrer"
+              class="inline-flex min-h-12 items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white transition hover:border-[#F08252] hover:text-[#F08252]"
+            >
+              Share on Facebook
             </a>
           )
         }
