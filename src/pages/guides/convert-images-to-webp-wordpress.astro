@@ -10,7 +10,7 @@ if (!plugin) {
 }
 
 const title = 'How to Convert JPG and PNG to WebP in WordPress'
-const description = 'Convert existing WordPress Media Library images to WebP with Rupanta. Follow the setup and bulk conversion steps, then verify a WebP file and its original.'
+const description = 'Bulk convert JPG and PNG images to WebP in WordPress with Rupanta, automate new uploads and check which image format your browser actually loads.'
 const canonical = new URL(Astro.url.pathname, Astro.site).href
 const pluginPath = new URL(plugin.canonical).pathname
 const { converter, settings } = plugin.screenshots
@@ -84,9 +84,15 @@ const linkClass = 'font-semibold text-orange-200 underline underline-offset-4 ho
             <li>In Rupanta’s <strong>Settings &gt; Automation and Delivery</strong>, enable <strong>Serve generated formats with picture markup on the front end</strong> and save.</li>
             <li>Open a page that displays a converted Media Library image. Reload with your browser’s Network panel open and check the image response for <code class="text-orange-200">Content-Type: image/webp</code>. On the same image’s <code class="text-orange-200">&lt;picture&gt;</code> element, the fallback <code class="text-orange-200">&lt;img&gt;</code> can still point to the JPG or PNG.</li>
           </ol>
+          <h3 class="mt-6 text-xl font-bold text-white">Why does WordPress still show a JPG or PNG after conversion?</h3>
           <p class="mt-4">
-            If the page serves the original, check that picture output is enabled, the attachment has been converted, and the page uses compatible WordPress image markup. Reload after clearing any cached page output.
+            Conversion creates a WebP copy. Delivery determines which file your visitor sees. The original Media Library URL alone cannot tell you which file the browser loaded.
           </p>
+          <ul class="mt-4 list-disc space-y-3 pl-6">
+            <li><strong>No WebP copy:</strong> Check the attachment’s conversion log and confirm that your server has a WebP encoder. See the <a href={pluginPath + '#faq'} class={linkClass}>Rupanta hosting and conversion FAQs</a>.</li>
+            <li><strong>WebP exists but the page loads the original:</strong> Check that picture output is enabled. Compare a standard WordPress Image block with the image on your page. If only the block serves WebP, check how your theme or page builder renders the image.</li>
+            <li><strong>The page still shows old markup:</strong> Clear the cached page, open the Network panel, disable browser caching and reload. Check the response for the image size your browser requested.</li>
+          </ul>
         </section>
 
         <section aria-labelledby="new-uploads">

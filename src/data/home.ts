@@ -209,7 +209,7 @@ export const projects: Project[] = [
       'Built a free WordPress plugin using on-server GD or Imagick encoding, background batch conversion, progress logs and compatible frontend picture markup.',
     result:
       'Published on WordPress.org with free WebP and AVIF conversion for new uploads and existing Media Library images.',
-    linkLabel: 'View Plugin',
+    linkLabel: 'View Rupanta WebP & AVIF Plugin',
     link: '/plugins/rupanta-media-converter/'
   },
   {

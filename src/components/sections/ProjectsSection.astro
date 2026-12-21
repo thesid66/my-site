@@ -112,7 +112,14 @@ const { projects } = Astro.props
                   <p class="text-xs font-semibold uppercase tracking-[0.25em] text-[#F08252]">
                     Result
                   </p>
-                  <p class="mt-2 text-sm leading-6 text-slate-300">{project.result}</p>
+                  <p class="mt-2 text-sm leading-6 text-slate-300">
+                    {project.result}
+                    {project.link === '/plugins/rupanta-media-converter/' && (
+                      <a href="/guides/convert-images-to-webp-wordpress/" class="block mt-2 font-semibold text-orange-200 underline underline-offset-4 hover:text-white">
+                        How to convert JPG and PNG to WebP in WordPress
+                      </a>
+                    )}
+                  </p>
                 </div>
               </div>
 

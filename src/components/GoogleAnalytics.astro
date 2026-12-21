@@ -15,6 +15,16 @@ const enableAnalytics = import.meta.env.PROD && gaId
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
           gtag('config', '${gaId}');
+          document.addEventListener('click', (event) => {
+            const link = event.target.closest('a[href]');
+            if (!link) return;
+
+            if (link.href === 'https://wordpress.org/plugins/lightweight-modern-media/') {
+              gtag('event', 'rupanta_wordpress_click', { link_url: link.href });
+            } else if (link.href.startsWith('https://github.com/thesid66/runway/releases/download/') && link.pathname.endsWith('.zip')) {
+              gtag('event', 'runway_download_click', { link_url: link.href });
+            }
+          });
         `}
       />
     </>
