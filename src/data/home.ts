@@ -169,6 +169,19 @@ export const projects: Project[] = [
     linkLabel: 'View Case Study',
     link: '#'
   },
+  {
+    title: 'Runway',
+    type: 'Windows desktop app',
+    image: '/images/runway/social.png',
+    description: 'A free, open-source script runner for local Node.js projects on Windows.',
+    tags: ['Electron', 'TypeScript', 'Node.js'],
+    features: ['Project discovery', 'Concurrent scripts', 'Live output'],
+    problem: 'Running an API and frontend in separate terminals makes it easy to lose track of each process.',
+    solution: 'Runway reads package.json scripts and shows running projects, logs and local URLs in one window.',
+    result: 'Developers can restart one server while the others keep running.',
+    linkLabel: 'Explore Runway',
+    link: '/projects/runway/'
+  },
   // {
   //   title: 'Payroll & Inventory Management System',
   //   type: 'Business Management System',

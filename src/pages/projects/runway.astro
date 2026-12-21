@@ -1,0 +1,204 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro'
+import Footer from '../../components/Footer.astro'
+
+const title = 'Runway – npm and pnpm Script Runner for Windows'
+const description = 'Run multiple Node.js projects on Windows with Runway. Start npm and pnpm scripts, follow live logs and restart individual servers. Free and open source.'
+const canonical = new URL('/projects/runway/', Astro.site).href
+const repo = 'https://github.com/thesid66/runway'
+const release = repo + '/releases/tag/v0.1.0'
+const download = repo + '/releases/download/v0.1.0/Runway-0.1.0-windows-x64.zip'
+const media = '/images/runway/'
+const poster = media + 'runway.png'
+const video = media + 'runway.mp4'
+const demo = 'Start a local API and storefront, check the live output, then restart the API while the storefront keeps running.'
+const nav = [['Features', 'features'], ['Use cases', 'use-cases'], ['How it works', 'workflow'], ['Requirements', 'requirements'], ['FAQ', 'faq']]
+const facts = [
+  ['Windows 10 and 11', 'Portable x64 download'],
+  ['npm and pnpm', 'Uses your installed tools'],
+  ['Local projects', 'No Runway account required'],
+  ['Free and open source', 'MIT licence']
+]
+const uses = [
+  ['Run a frontend and API', 'Start each dev server on its own port. Select a project to check its logs or restart it without interrupting the other server.'],
+  ['Switch between clients', 'Add several project folders, star the ones you use daily and press Ctrl + K to find a project by name.'],
+  ['Check a build', 'Choose a build, lint or test script from package.json. Review its output while your other projects keep running.']
+]
+const steps = [
+  ['Extract the ZIP', 'Choose Extract All, open the Runway folder and launch Runway.exe. Keep all extracted files together.'],
+  ['Add a location', 'Choose Add location and select the folder containing your Node.js projects. Runway finds their package.json files.'],
+  ['Choose a script', 'Select a project and a script such as dev, then choose Run project. Repeat for the next project.'],
+  ['Check the output', 'Follow the logs. When the server is ready, choose Open local URL to open it in your browser.']
+]
+const requirements: [string, string[]][] = [
+  ['Windows requirements', ['Windows 10 or 11 on an x64 PC', 'Node.js and npm or pnpm available on PATH', 'Project dependencies already installed']],
+  ['Supported scripts', ['Foreground scripts defined in package.json', 'Non-interactive commands that need no keyboard input', 'Trusted projects only. Scripts run with your Windows account permissions.']]
+]
+const faqs = [
+  ['Can I run multiple npm scripts at once?', 'Yes. Start a script, then select another project or script and run it. Give each server a different port. Runway prevents a second copy of the same script in the same project.'],
+  ['How does Runway choose npm or pnpm?', 'Runway checks the packageManager field in package.json first, then looks for a pnpm or Yarn lockfile. Otherwise it defaults to npm. npm and pnpm have been tested. Yarn and Corepack execution remain unverified.'],
+  ['Can I add a custom command?', 'Add it to the scripts section of package.json, then choose Rescan. Runway lists project scripts and does not provide a standalone terminal.'],
+  ['What happens when I close the window?', 'Your commands keep running in the Windows system tray. Right-click the tray icon and choose Quit Runway to stop tracked commands and exit. Commands do not restart automatically next time.'],
+  ['Is Runway free?', 'Yes. The Windows download and source code are free under the MIT licence. You can use Runway without creating an account.']
+]
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebPage', '@id': canonical + '#webpage',
+      mainEntity: { '@id': canonical + '#software' },
+      breadcrumb: { '@id': canonical + '#breadcrumb' },
+      hasPart: { '@id': canonical + '#faq' }
+    },
+    {
+      '@type': 'SoftwareApplication', '@id': canonical + '#software',
+      name: 'Runway', url: canonical, description,
+      author: { '@id': new URL('/#person', Astro.site).href },
+      applicationCategory: 'DeveloperApplication', operatingSystem: 'Windows 10 or 11 (x64)',
+      softwareVersion: '0.1.0', license: repo + '/blob/main/LICENSE',
+      downloadUrl: download, screenshot: new URL(poster, Astro.site).href, isAccessibleForFree: true,
+      offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD', url: release },
+      video: {
+        '@type': 'VideoObject', name: 'Run two Node.js projects with Runway on Windows',
+        description: demo, thumbnailUrl: new URL(poster, Astro.site).href, contentUrl: new URL(video, Astro.site).href,
+        uploadDate: '2026-12-21', duration: 'PT21S'
+      }
+    },
+    {
+      '@type': 'BreadcrumbList', '@id': canonical + '#breadcrumb',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Siddhartha Gautam', item: Astro.site?.href },
+        { '@type': 'ListItem', position: 2, name: 'Runway', item: canonical }
+      ]
+    },
+    {
+      '@type': 'FAQPage', '@id': canonical + '#faq',
+      mainEntity: faqs.map(([question, answer]) => ({
+        '@type': 'Question', name: question, acceptedAnswer: { '@type': 'Answer', text: answer }
+      }))
+    }
+  ]
+}
+const primary = 'inline-flex min-h-12 items-center justify-center rounded-full bg-[#F08252] px-6 py-3 text-sm font-bold text-slate-950 shadow-lg shadow-orange-500/20 transition hover:-translate-y-0.5 hover:bg-orange-500'
+const secondary = 'inline-flex min-h-12 items-center justify-center rounded-full border border-white/15 px-6 py-3 text-sm font-semibold text-white hover:border-[#F08252] hover:text-[#F08252]'
+const heading = 'text-4xl font-bold tracking-tight text-white md:text-5xl'
+---
+
+<BaseLayout title={title} description={description} canonical={canonical} image={new URL(media + 'social.png', Astro.site).href} twitterCard="summary_large_image">
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g, '\\u003c')}></script>
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-slate-950/85 backdrop-blur-xl">
+    <div class="mx-auto flex min-h-17 max-w-6xl items-center justify-between gap-3 px-6 py-3">
+      <a href="/" class="text-lg font-bold tracking-tight text-white">Siddhartha<span class="text-[#F08252]">.</span></a>
+      <nav class="hidden items-center gap-6 lg:flex" aria-label="Runway page sections">
+        {nav.map(([label, id]) => <a class="text-sm font-semibold text-slate-300 hover:text-[#F08252]" href={'#' + id}>{label}</a>)}
+      </nav>
+      <a href={repo} class={primary}>GitHub</a>
+    </div>
+  </header>
+  <main>
+    <section class="relative overflow-hidden px-6 py-14 md:py-20">
+      <div class="absolute inset-0 -z-10 bg-[radial-gradient(circle_at_top_left,_rgba(240,130,82,0.14),_transparent_32%)]"></div>
+      <div class="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-12">
+        <div class="min-w-0">
+          <p class="inline-flex rounded-full border border-[#F08252]/25 bg-[#F08252]/10 px-4 py-2 text-sm font-semibold text-orange-200">Runway v0.1.0 · Windows preview</p>
+          <h1 class="mt-7 text-balance text-[2.5rem] font-bold leading-[1.02] tracking-[-0.055em] text-white sm:text-5xl xl:text-6xl">
+            Run local Node.js projects <span class="block text-[#F08252]">in one window</span>
+          </h1>
+          <p class="mt-7 text-lg leading-8 text-slate-300">Runway is a free npm and pnpm script runner for Windows. Launch your frontend and API side by side, follow live logs and restart either server without switching terminal tabs.</p>
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href={download} class={primary}>Download for Windows x64</a>
+            <a href="#workflow" class={secondary}>How to install</a>
+          </div>
+        </div>
+        <figure class="relative min-w-0">
+          <a href={poster} class="block rounded-3xl border border-white/10 bg-white/5 p-2 shadow-2xl hover:border-[#F08252] sm:p-3 md:rounded-4xl md:p-4">
+            <div class="md:rounded-3xl md:bg-linear-to-br md:from-[#F08252] md:via-orange-500 md:to-slate-800 md:p-1">
+              <img src={poster} width="1280" height="920" fetchpriority="high" alt="Runway showing two running npm projects and the storefront server logs" class="h-auto w-full rounded-2xl md:rounded-[1.35rem]" />
+            </div>
+          </a>
+          <figcaption class="float-soft pointer-events-none absolute -right-4 -top-6 hidden rounded-2xl border border-white/10 bg-slate-800/90 px-5 py-4 text-sm font-semibold text-white shadow-2xl md:block">Two projects running side by side</figcaption>
+        </figure>
+      </div>
+    </section>
+    <div class="border-y border-white/10 bg-white/[0.025] px-6">
+      <div class="mx-auto grid max-w-6xl sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-white/10">
+        {facts.map(([label, detail]) => <div class="py-5 sm:px-6"><strong class="block text-white">{label}</strong><span class="mt-1 block text-sm text-slate-400">{detail}</span></div>)}
+      </div>
+    </div>
+    <div class="mx-auto max-w-6xl space-y-24 px-6 py-24">
+      <section id="features" class="grid items-center gap-8 lg:grid-cols-[0.8fr_1.2fr] lg:gap-12">
+        <div>
+          <h2 class={heading}>See which scripts are running</h2>
+          <p class="mt-5 text-lg leading-8 text-slate-300">{demo}</p>
+          <a class="mt-5 inline-block font-semibold text-orange-200 underline underline-offset-4 hover:text-white" href={video}>Open the 21-second silent demo</a>
+        </div>
+        <video controls playsinline preload="none" poster={poster} src={video} width="1280" height="920" aria-label="Runway demo showing the API restarting independently" class="w-full rounded-3xl border border-white/10 bg-white/5 p-2 sm:p-3"></video>
+      </section>
+      <section id="use-cases">
+        <h2 class={heading}>When to use Runway</h2>
+        <div class="mt-10 grid gap-5 lg:grid-cols-3">
+          {uses.map(([label, detail]) => (
+            <article class="rounded-3xl border border-white/10 bg-white/5 p-7">
+              <h3 class="text-xl font-bold text-white">{label}</h3>
+              <p class="mt-3 leading-7 text-slate-400">{detail}</p>
+            </article>
+          ))}
+        </div>
+      </section>
+      <section id="workflow">
+        <p class="mb-3 text-sm font-semibold text-[#F08252]">How it works</p>
+        <h2 class={heading}>How to run Node.js scripts on Windows</h2>
+        <ol class="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+          {steps.map(([label, detail], i) => (
+            <li class="border-t-2 border-[#F08252] bg-linear-to-b from-[#F08252]/10 to-transparent px-6 py-7">
+              <span class="text-sm font-bold text-[#F08252]">0{i + 1}</span>
+              <h3 class="mt-7 text-xl font-bold text-white">{label}</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-400">{detail}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+      <section id="requirements" class="grid gap-6 lg:grid-cols-2">
+        {requirements.map(([label, items]) => (
+          <article class="rounded-4xl border border-white/10 bg-white/5 p-8 md:p-10">
+            <h2 class="text-3xl font-bold tracking-tight text-white">{label}</h2>
+            <ul class="mt-8 list-disc space-y-4 pl-5 text-slate-300 marker:text-[#F08252]">
+              {items.map(item => <li>{item}</li>)}
+            </ul>
+          </article>
+        ))}
+      </section>
+      <section id="faq">
+        <h2 class={heading}>Runway FAQ</h2>
+        <div class="mt-12 space-y-3">
+          {faqs.map(([question, answer]) => (
+            <details class="group rounded-2xl border border-white/10 bg-white/[0.04] px-6 py-5 open:border-[#F08252]/40 open:bg-white/[0.06]">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-6 font-semibold text-white">
+                {question}<span class="text-xl text-[#F08252] transition group-open:rotate-45" aria-hidden="true">+</span>
+              </summary>
+              <p class="max-w-3xl pt-4 leading-7 text-slate-400">{answer}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+      <section id="download" class="flex flex-col gap-8 rounded-4xl border border-[#F08252]/30 bg-[radial-gradient(circle_at_85%_20%,rgba(240,130,82,0.24),transparent_32%),#0f172a] p-8 md:p-12 lg:flex-row lg:items-center lg:justify-between">
+        <div class="max-w-xl">
+          <h2 class="text-3xl font-bold tracking-tight text-white md:text-4xl">Download Runway for Windows</h2>
+          <p class="mt-3 leading-7 text-slate-300">This v0.1.0 preview is unsigned. Windows may show a security prompt. Check the SHA-256 checksum in the release assets.</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a class={primary} href={download}>Download ZIP</a>
+          <a class={secondary} href={release}>Release notes</a>
+        </div>
+      </section>
+      <a href="/#projects" class="inline-block font-semibold text-orange-200 underline underline-offset-4 hover:text-white">See more projects by Siddhartha Gautam</a>
+    </div>
+  </main>
+  <Footer linkPrefix="/" />
+</BaseLayout>
+
+<style>
+  section[id] {
+    scroll-margin-top: 6rem;
+  }
+</style>
