@@ -1,0 +1,3489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="utf-8">
+	<meta
+		name="viewport"
+		content="width=device-width, initial-scale=1"
+	>
+	<title>Frequently Asked Question | Kasthamandap Supermecado</title>
+			<meta
+			name="description"
+			content="Answers to common questions about shopping, pickup, delivery, payment, and orders."
+		>
+	
+	<link
+		rel="icon"
+		type="image/x-icon"
+		href="/kastha/storage/ks-assets/kasthamandap-favicon-color.png"
+	>
+	<link rel="preload" as="style" href="/kastha/build/assets/app-fMvbhyZv.css" /><link rel="stylesheet" href="/kastha/build/assets/app-fMvbhyZv.css" data-navigate-track="reload" />
+	
+
+<!-- Livewire Styles --><style >[wire\:loading][wire\:loading], [wire\:loading\.delay][wire\:loading\.delay], [wire\:loading\.list-item][wire\:loading\.list-item], [wire\:loading\.inline-block][wire\:loading\.inline-block], [wire\:loading\.inline][wire\:loading\.inline], [wire\:loading\.block][wire\:loading\.block], [wire\:loading\.flex][wire\:loading\.flex], [wire\:loading\.table][wire\:loading\.table], [wire\:loading\.grid][wire\:loading\.grid], [wire\:loading\.inline-flex][wire\:loading\.inline-flex] {display: none;}[wire\:loading\.delay\.none][wire\:loading\.delay\.none], [wire\:loading\.delay\.shortest][wire\:loading\.delay\.shortest], [wire\:loading\.delay\.shorter][wire\:loading\.delay\.shorter], [wire\:loading\.delay\.short][wire\:loading\.delay\.short], [wire\:loading\.delay\.default][wire\:loading\.delay\.default], [wire\:loading\.delay\.long][wire\:loading\.delay\.long], [wire\:loading\.delay\.longer][wire\:loading\.delay\.longer], [wire\:loading\.delay\.longest][wire\:loading\.delay\.longest] {display: none;}[wire\:offline][wire\:offline] {display: none;}[wire\:dirty]:not(textarea):not(input):not(select) {display: none;}:root {--livewire-progress-bar-color: #2299dd;}[x-cloak="x-cloak"],[x-cloak=""] {display: none !important;}[wire\:cloak="wire:cloak"],[wire\:cloak=""] {display: none !important;}dialog#livewire-error::backdrop {background-color: rgba(0, 0, 0, .6);}</style>
+<meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'"><script defer src="/kastha/demo.js"></script><script defer src="/kastha/focus.js"></script><script defer src="/kastha/collapse.js"></script><script defer src="/kastha/alpine.js"></script></head>
+
+<body class="ks-storefront min-h-screen text-slate-900 antialiased">
+	<header
+	x-data="publicHeader({
+    defaultCategoryId: 1,
+    categories: JSON.parse('[{\u0022id\u0022:1,\u0022name\u0022:\u0022Rice and Grains\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/rice-and-grains\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:2,\u0022children\u0022:[]},{\u0022id\u0022:2,\u0022name\u0022:\u0022Lentils and Beans\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/lentils-and-beans\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:2,\u0022children\u0022:[]},{\u0022id\u0022:3,\u0022name\u0022:\u0022Spices and Masala\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/spices-and-masala\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:2,\u0022children\u0022:[]},{\u0022id\u0022:4,\u0022name\u0022:\u0022Oil and Ghee\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/oil-and-ghee\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:1,\u0022children\u0022:[]},{\u0022id\u0022:5,\u0022name\u0022:\u0022Noodles and Instant Food\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/noodles-and-instant-food\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:1,\u0022children\u0022:[]},{\u0022id\u0022:6,\u0022name\u0022:\u0022Pickles and Chutney\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/pickles-and-chutney\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:1,\u0022children\u0022:[]},{\u0022id\u0022:7,\u0022name\u0022:\u0022Snacks and Sweets\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/snacks-and-sweets\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:0,\u0022children\u0022:[]},{\u0022id\u0022:8,\u0022name\u0022:\u0022Tea and Drinks\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/tea-and-drinks\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:1,\u0022children\u0022:[]},{\u0022id\u0022:9,\u0022name\u0022:\u0022Flour and Cooking Essentials\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/flour-and-cooking-essentials\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:0,\u0022children\u0022:[]},{\u0022id\u0022:10,\u0022name\u0022:\u0022Frozen Food\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/frozen-food\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:0,\u0022children\u0022:[]},{\u0022id\u0022:11,\u0022name\u0022:\u0022Fresh Items\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/fresh-items\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:0,\u0022children\u0022:[]},{\u0022id\u0022:12,\u0022name\u0022:\u0022Puja and Festival Items\u0022,\u0022description\u0022:\u0022Browse grocery products from this category.\u0022,\u0022href\u0022:\u0022/kastha/category/puja-and-festival-items\u0022,\u0022image\u0022:\u0022/kastha/storage/categories/category-placeholder.svg\u0022,\u0022products_count\u0022:0,\u0022children\u0022:[]}]'),
+    compactPoint: 120
+})"
+	class="sticky top-0 z-50 border-b border-slate-200 bg-white backdrop-blur transition-shadow duration-300"
+	:class="scrolled ? 'shadow-lg shadow-slate-950/5' : ''"
+	@keydown.escape.window="closeAll()"
+>
+	<div
+		class="grid overflow-hidden"
+	>
+		<div class="min-h-0 overflow-hidden">
+			<div class="hidden border-b border-white/10 bg-[var(--ks-charcoal)] text-white lg:block">
+	<div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-[1500px]">
+	<div class="flex items-center justify-between py-2 text-label font-semibold">
+			<p class="text-[var(--ks-rice-beige)]">
+				Portugal delivery · Lisbon pickup · Diyo home brand
+
+									<span class="ml-2 inline-flex items-center gap-1 text-[var(--ks-festive-gold)]">
+						<span>•</span>
+
+						<a
+							href="tel:+351910996393"
+							class="transition hover:text-[var(--ks-primary)]"
+						>
+							+351 910 996 393
+						</a>
+					</span>
+							</p>
+
+			<div class="flex items-center gap-5 text-[var(--ks-rice-beige)]">
+				<a
+					href="/kastha/track-order/"
+					class="transition hover:text-[var(--ks-primary)]"
+				>
+					Track order
+				</a>
+
+				<a
+					href="/kastha/delivery/"
+					class="transition hover:text-[var(--ks-primary)]"
+				>
+					Delivery info
+				</a>
+
+				<a
+					href="/kastha/faq/"
+					class="transition hover:text-[var(--ks-primary)]"
+				>
+					FAQ
+				</a>
+
+				<a
+					href="https://wa.me/351920166367"
+					 target="_blank"
+						rel="noopener noreferrer" 					class="transition hover:text-[var(--ks-primary)]"
+				>
+					Support
+				</a>
+
+				<a
+		href="/kastha/login/"
+		class="inline-flex items-center gap-1.5 text-xs font-black text-[var(--ks-rice-beige)] transition hover:text-[var(--ks-primary)]"
+	>
+		<i class="fa-solid fa-user text-[11px]"></i>
+
+		Login
+	</a>
+
+				<div
+		data-dropdown-align="end"
+		x-data="{
+    open: false,
+    dropdownStyle: '',
+
+    toggle() {
+        this.open = !this.open;
+
+        if (this.open) {
+            this.positionDropdown();
+        }
+    },
+
+    close() {
+        this.open = false;
+    },
+
+    positionDropdown() {
+        this.$nextTick(() => {
+            const rect = this.$refs.trigger.getBoundingClientRect();
+            const width = Math.min(160, window.innerWidth - 16);
+            const container = this.$refs.trigger.closest('[data-dropdown-align]');
+            const start = container.dataset.dropdownAlign === 'start';
+            const left = Math.max(8, Math.min(start ? rect.left : rect.right - width, window.innerWidth - width - 8));
+            const origin = start ? container.getBoundingClientRect() : { left: 0, top: 0 };
+
+            this.dropdownStyle = `
+						position: ${start ? 'absolute' : 'fixed'};
+						top: ${rect.bottom - origin.top + 8}px;
+						left: ${left - origin.left}px;
+						width: ${width}px;
+					`;
+        });
+    },
+}"
+		x-on:resize.window="open && positionDropdown()"
+		x-on:scroll.window="open && positionDropdown()"
+		@click.outside="close()"
+		class="relative inline-flex"
+	>
+		<button
+			x-ref="trigger"
+			type="button"
+			class="inline-flex items-center gap-1 text-label font-black transition"
+			x-on:click="toggle()"
+			aria-label="Change language"
+			:aria-expanded="open.toString()"
+		>
+			<img
+				src="/kastha/images/flags/gb.svg"
+				alt="English"
+				class="h-4 w-4 rounded-full object-cover"
+			/>
+
+			<span>
+				En
+			</span>
+
+			
+		</button>
+
+				<template x-teleport="body">
+					<div
+				x-cloak
+				x-show="open"
+				x-transition:enter="ks-fade-enter"
+				x-transition:enter-start="opacity-0"
+				x-transition:enter-end="opacity-100"
+				x-transition:leave="ks-fade-leave"
+				x-transition:leave-start="opacity-100"
+				x-transition:leave-end="opacity-0"
+				x-bind:style="dropdownStyle"
+				class="z-[100] gap-1.5 overflow-hidden rounded-md border border-slate-200 bg-white shadow-xl"
+				x-on:click.outside="close()"
+			>
+									<a
+						href="/kastha/faq/"
+						class="flex items-center gap-2 rounded-md px-3 py-2 text-body font-semibold text-slate-700 hover:bg-slate-100"
+					>
+						<img
+							src="/kastha/images/flags/gb.svg"
+							alt="English"
+							class="h-4 w-4 rounded-full object-cover"
+						>
+
+						<span>
+							English
+						</span>
+					</a>
+									<a
+						href="/kastha/pt/faq/"
+						class="flex items-center gap-2 rounded-md px-3 py-2 text-body font-semibold text-slate-700 hover:bg-slate-100"
+					>
+						<img
+							src="/kastha/images/flags/pt.svg"
+							alt="Portuguese"
+							class="h-4 w-4 rounded-full object-cover"
+						>
+
+						<span>
+							Português
+						</span>
+					</a>
+							</div>
+				</template>
+			</div>
+			</div>
+		</div>
+</div>
+</div>
+		</div>
+	</div>
+
+	<div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-[1500px]">
+	<div
+			class="ks-header-row flex items-center justify-between gap-4 py-4 lg:gap-6"
+			:class="{ 'py-2': scrolled, 'py-4': !scrolled }"
+		>
+			<a
+	href="/kastha/"
+	class="ks-header-logo inline-flex items-center overflow-hidden"
+	:class="scrolled ? 'w-[180px] sm:w-[200px]' : 'w-[220px] sm:w-[280px]'"
+	aria-label="Kasthamandap Lda. home"
+>
+			<img
+			src="/kastha/storage/business/01KTDMCS8YK1J30K5BD2WHNZA2.svg"
+			alt="Kasthamandap Supermecado"
+			class="w-[280px] rounded-md"
+		>
+	</a>
+			<div class="flex gap-3">
+				<nav class="hidden items-center gap-1 lg:flex">
+	
+	<div
+	class="relative"
+	@mouseenter="aboutOpen = true; megaOpen = false; userOpen = false; searchOpen = false"
+	@mouseleave="if (!$el.contains(document.activeElement)) aboutOpen = false"
+	@focusout="if (!$el.contains($event.relatedTarget)) aboutOpen = false"
+	@click.outside="aboutOpen = false"
+	@keydown.escape.stop="aboutOpen = false; $refs.aboutDisclosure.focus()"
+>
+	<div class="flex items-center">
+	<a
+		href="/kastha/about/"
+		class="inline-flex items-center gap-2 rounded-md whitespace-nowrap px-2 py-2 text-body xl:px-4 font-bold text-slate-700 transition"
+		:class="{ 'bg-[var(--ks-primary-dark)] text-white!': aboutOpen }"
+	>
+		About us
+	</a>
+	<button
+		type="button"
+		x-ref="aboutDisclosure"
+		aria-controls="about-dropdown"
+		:aria-expanded="aboutOpen.toString()"
+		aria-label="About us"
+		class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-[var(--ks-charcoal)] hover:bg-[var(--ks-primary-soft)]"
+		@click="aboutOpen = !aboutOpen; megaOpen = false; userOpen = false; searchOpen = false"
+	>
+		<i
+			aria-hidden="true"
+			class="fa-solid fa-chevron-down text-[11px] transition-transform duration-200"
+			:class="{ 'rotate-180': aboutOpen }"
+		></i>
+	</button>
+	</div>
+
+	<div
+		id="about-dropdown"
+		x-cloak
+		x-show="aboutOpen"
+		x-transition:enter="ks-fade-enter"
+		x-transition:enter-start="opacity-0"
+		x-transition:enter-end="opacity-100"
+		x-transition:leave="ks-fade-leave"
+		x-transition:leave-start="opacity-100"
+		x-transition:leave-end="opacity-0"
+		class="absolute left-0 top-full z-50 w-[360px] pt-3"
+	>
+		<div class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-2xl">
+			<div class="bg-linear-to-br border-b border-slate-100 from-[var(--ks-warm-cream)] to-white p-5">
+				<p class="text-label font-black uppercase tracking-[0.16em] text-amber-700">
+					Learn about us
+				</p>
+
+				<h3 class="mt-2 text-xl font-black text-[var(--ks-charcoal)]">
+					Your trusted grocery store in Lisbon
+				</h3>
+
+				<p class="mt-2 text-body leading-6 text-slate-500">
+					Explore our story, Diyo home brand, delivery support, and customer help pages.
+				</p>
+			</div>
+
+			<div class="p-3">
+				<a
+	href="/kastha/about/"
+		class="group flex items-start gap-3 rounded-md p-3 transition hover:bg-slate-50"
+>
+			<span class="bg-[var(--ks-primary-dark)]/10 text-[var(--ks-primary-dark)] flex h-10 w-10 shrink-0 items-center justify-center rounded-md">
+			<i class="fa-solid fa-store text-sm"></i>
+		</span>
+	
+	<span class="min-w-0">
+		<span class="block text-body font-black text-[var(--ks-charcoal)] transition group-hover:text-[var(--ks-primary-dark)]">
+			About Kasthamandap
+		</span>
+
+					<span class="mt-1 block text-label leading-5 text-slate-500">
+				Learn about the Lisbon store and grocery mission.
+			</span>
+			</span>
+</a>
+
+				<a
+	href="/kastha/diyo/"
+		class="group flex items-start gap-3 rounded-md p-3 transition hover:bg-slate-50"
+>
+			<span class="bg-amber-100 text-amber-700 flex h-10 w-10 shrink-0 items-center justify-center rounded-md">
+			<i class="fa-solid fa-certificate text-sm"></i>
+		</span>
+	
+	<span class="min-w-0">
+		<span class="block text-body font-black text-[var(--ks-charcoal)] transition group-hover:text-[var(--ks-primary-dark)]">
+			Diyo home brand
+		</span>
+
+					<span class="mt-1 block text-label leading-5 text-slate-500">
+				Discover our trusted Diyo grocery essentials.
+			</span>
+			</span>
+</a>
+
+				<a
+	href="/kastha/delivery/"
+		class="group flex items-start gap-3 rounded-md p-3 transition hover:bg-slate-50"
+>
+			<span class="bg-slate-100 text-slate-700 flex h-10 w-10 shrink-0 items-center justify-center rounded-md">
+			<i class="fa-solid fa-truck-fast text-sm"></i>
+		</span>
+	
+	<span class="min-w-0">
+		<span class="block text-body font-black text-[var(--ks-charcoal)] transition group-hover:text-[var(--ks-primary-dark)]">
+			Delivery &amp; pickup
+		</span>
+
+					<span class="mt-1 block text-label leading-5 text-slate-500">
+				Portugal delivery and Lisbon store pickup information.
+			</span>
+			</span>
+</a>
+
+				<a
+	href="/kastha/track-order/"
+		class="group flex items-start gap-3 rounded-md p-3 transition hover:bg-slate-50"
+>
+			<span class="bg-amber-100 text-amber-700 flex h-10 w-10 shrink-0 items-center justify-center rounded-md">
+			<i class="fa-solid fa-route text-sm"></i>
+		</span>
+	
+	<span class="min-w-0">
+		<span class="block text-body font-black text-[var(--ks-charcoal)] transition group-hover:text-[var(--ks-primary-dark)]">
+			Track order
+		</span>
+
+					<span class="mt-1 block text-label leading-5 text-slate-500">
+				Check order progress using your order number and email.
+			</span>
+			</span>
+</a>
+
+				<a
+	href="/kastha/faq/"
+		class="group flex items-start gap-3 rounded-md p-3 transition hover:bg-slate-50"
+>
+			<span class="bg-slate-100 text-slate-700 flex h-10 w-10 shrink-0 items-center justify-center rounded-md">
+			<i class="fa-solid fa-circle-question text-sm"></i>
+		</span>
+	
+	<span class="min-w-0">
+		<span class="block text-body font-black text-[var(--ks-charcoal)] transition group-hover:text-[var(--ks-primary-dark)]">
+			FAQ
+		</span>
+
+					<span class="mt-1 block text-label leading-5 text-slate-500">
+				Common questions about orders, delivery, and products.
+			</span>
+			</span>
+</a>
+
+				<a
+	href="/kastha/contact/"
+		class="group flex items-start gap-3 rounded-md p-3 transition hover:bg-slate-50"
+>
+			<span class="bg-emerald-100 text-emerald-700 flex h-10 w-10 shrink-0 items-center justify-center rounded-md">
+			<i class="fa-solid fa-headset text-sm"></i>
+		</span>
+	
+	<span class="min-w-0">
+		<span class="block text-body font-black text-[var(--ks-charcoal)] transition group-hover:text-[var(--ks-primary-dark)]">
+			Contact the store
+		</span>
+
+					<span class="mt-1 block text-label leading-5 text-slate-500">
+				Call, email, WhatsApp, or visit us in Lisbon.
+			</span>
+			</span>
+</a>
+			</div>
+		</div>
+	</div>
+</div>
+
+	
+	<div
+		class="flex items-center"
+		@mouseenter="megaOpen = true; aboutOpen = false; userOpen = false; searchOpen = false; activeCategory = activeCategory || (categories[0] ? categories[0].id : null)"
+		@mouseleave="if (!$el.contains(document.activeElement)) megaOpen = false"
+		@focusout="if (!$el.contains($event.relatedTarget)) megaOpen = false"
+		@click.outside="megaOpen = false"
+		@keydown.escape.stop="megaOpen = false; $refs.shopDisclosure.focus()"
+	>
+		<a
+			href="/kastha/shop/"
+			class="hover:text-[var(--ks-primary-soft)]! inline-flex items-center gap-2 rounded-md whitespace-nowrap px-2 py-2 text-body xl:px-4 font-bold transition hover:bg-[var(--ks-primary-dark)]"
+			:class="{ 'bg-[var(--ks-primary-dark)] text-white!': megaOpen }"
+		>
+			Shop
+		</a>
+		<button
+			type="button"
+			x-ref="shopDisclosure"
+			aria-controls="shop-mega-menu"
+			:aria-expanded="megaOpen.toString()"
+			aria-label="Shop groceries"
+			class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-[var(--ks-charcoal)] hover:bg-[var(--ks-primary-soft)]"
+			@click="megaOpen = !megaOpen; aboutOpen = false; userOpen = false; searchOpen = false"
+		>
+			<i
+				aria-hidden="true"
+				class="fa-solid fa-chevron-down text-[11px] transition-transform duration-200"
+				:class="{ 'rotate-180': megaOpen }"
+			></i>
+		</button>
+		<div
+	id="shop-mega-menu"
+	x-cloak
+	x-show="megaOpen"
+	x-transition:enter="ks-fade-enter"
+	x-transition:enter-start="opacity-0"
+	x-transition:enter-end="opacity-100"
+	x-transition:leave="ks-fade-leave"
+	x-transition:leave-start="opacity-100"
+	x-transition:leave-end="opacity-0"
+	class="absolute left-0 right-0 top-full hidden border-b border-slate-200 bg-white shadow-2xl lg:block"
+	@mouseenter="megaOpen = true"
+>
+	<div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-[1500px]">
+	<div class="grid min-h-[420px] grid-cols-[330px_1fr] gap-0 py-6">
+			
+			<div class="border-r border-slate-200 pr-5">
+				<div class="mb-4 flex items-center justify-between">
+					<div>
+						<p class="text-label font-black uppercase tracking-[0.16em] text-amber-700">
+							Browse categories
+						</p>
+
+						<h3 class="mt-1 text-xl font-black text-[var(--ks-charcoal)]">
+							Shop groceries
+						</h3>
+					</div>
+				</div>
+
+				<div class="max-h-[400px] space-y-2 overflow-y-auto pr-2">
+					<template
+						x-for="category in categories"
+						:key="category.id"
+					>
+						<a
+							:href="category.href"
+							class="group flex items-center gap-3 rounded-md p-3 transition"
+							:class="activeCategory === category.id ? 'bg-[var(--ks-primary-dark)] text-white! shadow-sm' :
+							    'text-[var(--ks-charcoal)] hover:bg-[var(--ks-warm-cream)] hover:text-[var(--ks-primary-dark)]'"
+							@mouseenter="activeCategory = category.id"
+							@focus="activeCategory = category.id"
+						>
+							<span class="flex h-11 w-11 shrink-0 items-center justify-center overflow-hidden rounded-md bg-white/90">
+								<img
+									:src="category.image"
+									:alt="category.name"
+									class="h-full w-full object-contain p-1.5"
+								>
+							</span>
+
+							<span class="min-w-0 flex-1">
+								<span
+									class="block truncate text-body font-black"
+									x-text="category.name"
+								></span>
+
+								<span
+									class="mt-0.5 block text-label"
+									:class="activeCategory === category.id ? 'text-[var(--ks-warm-cream)]' : 'text-[var(--ks-text-soft)]'"
+								>
+									<span x-text="category.products_count"></span>
+									products
+								</span>
+							</span>
+
+							<i class="fa-solid fa-arrow-right text-xs transition-transform duration-200 group-hover:translate-x-1"></i>
+						</a>
+					</template>
+				</div>
+			</div>
+
+			
+			<div class="pl-8">
+				<template x-if="active">
+					<div class="grid h-full gap-8 lg:grid-cols-[1fr_340px]">
+						<div>
+							<div class="mb-6">
+								<span class="ks-badge ks-badge--diyo">
+	Featured category
+</span>
+
+								<h3
+									class="mt-4 text-4xl font-black tracking-tight text-[var(--ks-charcoal)]"
+									x-text="active.name"
+								></h3>
+
+								<p
+									class="mt-3 max-w-2xl text-body leading-7 text-slate-600"
+									x-text="active.description"
+								></p>
+							</div>
+
+							<div class="grid gap-3 sm:grid-cols-2">
+								<template x-if="(active.children || []).length">
+									<template
+										x-for="child in (active.children || [])"
+										:key="child.id"
+									>
+										<a
+											:href="child.href"
+											class="rounded-md border border-[var(--ks-sand-border)] bg-[var(--ks-warm-cream)] p-4 text-body font-bold text-[var(--ks-charcoal)] transition hover:border-[var(--ks-primary)] hover:bg-white hover:text-[var(--ks-primary-dark)]"
+											x-text="child.name"
+										></a>
+									</template>
+								</template>
+							</div>
+
+							<template x-if="! (active.children || []).length">
+								<div class="grid gap-4 sm:grid-cols-2">
+									<a
+										:href="active.href"
+										class="rounded-md border border-[var(--ks-sand-border)] bg-[var(--ks-warm-cream)] p-6 transition hover:border-[var(--ks-primary)] hover:bg-white"
+									>
+										<p class="text-label font-black uppercase tracking-[0.14em] text-[var(--ks-primary-dark)]">
+											Shop category
+										</p>
+
+										<h4
+											class="mt-3 text-2xl font-black text-[var(--ks-charcoal)]"
+											x-text="active.name"
+										></h4>
+
+										<p class="mt-2 text-body leading-6 text-slate-500">
+											View all active products in this category.
+										</p>
+									</a>
+
+									<a
+										href="/kastha/shop/"
+										class="rounded-md border border-[var(--ks-sand-border)] bg-[var(--ks-charcoal)] p-6 text-white transition hover:bg-[var(--ks-primary-dark)]"
+									>
+										<p class="text-label font-black uppercase tracking-[0.14em] text-amber-300">
+											Explore more
+										</p>
+
+										<h4 class="text-white! mt-3 text-2xl font-black">
+											View all products
+										</h4>
+
+										<p class="mt-2 text-body leading-6 text-slate-300">
+											Browse the full Kasthamandap grocery catalogue.
+										</p>
+									</a>
+								</div>
+							</template>
+
+							<div class="mt-7 flex flex-wrap gap-3">
+								<a
+									:href="active.href"
+									class="text-white! inline-flex items-center justify-center rounded-md bg-[var(--ks-primary-dark)] px-5 py-3 text-body font-bold transition hover:bg-[var(--ks-primary-deep)]"
+								>
+									Shop this category
+								</a>
+
+								<a
+		href="/kastha/shop/"
+		class="ks-button rounded-md ks-button--outline ks-button--md"
+	>
+		All products
+	</a>
+							</div>
+						</div>
+
+						<div class="bg-linear-to-br rounded-md from-[var(--ks-warm-cream)] via-white to-[var(--ks-rice-beige)] p-5">
+							<div class="aspect-square rounded-md bg-white p-8 shadow-sm">
+								<img
+									:src="active.image"
+									:alt="active.name"
+									class="h-full w-full object-contain"
+								>
+							</div>
+
+							<div class="bg-linear-to-r mt-5 rounded-md from-[var(--ks-diyo-green-light)] to-[var(--ks-diyo-green-dark)] p-5 text-white">
+								<p class="text-label font-black uppercase tracking-[0.16em] text-white/90">
+									Diyo and grocery essentials
+								</p>
+
+								<p class="mt-2 text-xl font-black">
+									Authentic products for everyday cooking.
+								</p>
+							</div>
+						</div>
+					</div>
+				</template>
+			</div>
+		</div>
+</div>
+</div>
+	</div>
+
+	<a
+		href="/kastha/diyo/"
+		class="hover:text-white! rounded-md whitespace-nowrap px-2 py-2 text-body xl:px-4 font-bold transition hover:bg-[var(--ks-diyo-green-dark)]"
+	>
+		Diyo
+	</a>
+
+	<a
+		href="/kastha/offers/"
+		class="hover:text-white! rounded-md whitespace-nowrap px-2 py-2 text-body xl:px-4 font-bold transition hover:bg-[var(--ks-primary-dark)]"
+	>
+		Offers
+	</a>
+
+	<a
+		href="/kastha/new-arrivals/"
+		class="hover:text-white! rounded-md whitespace-nowrap px-2 py-2 text-body xl:px-4 font-bold transition hover:bg-[var(--ks-primary-dark)]"
+	>
+		New arrivals
+	</a>
+
+	<a
+		href="/kastha/delivery/"
+		class="hover:text-white! rounded-md whitespace-nowrap px-2 py-2 text-body xl:px-4 font-bold transition hover:bg-[var(--ks-primary-dark)]"
+	>
+		Delivery
+	</a>
+
+	<a
+		href="/kastha/contact/"
+		class="hover:text-white! rounded-md whitespace-nowrap px-2 py-2 text-body xl:px-4 font-bold transition hover:bg-[var(--ks-primary-dark)]"
+	>
+		Contact
+	</a>
+</nav>
+
+				<div class="flex items-center gap-2 sm:gap-3">
+					<div
+	class="relative hidden lg:block"
+	@click.outside="searchOpen = false"
+>
+	<button
+		type="button"
+		class="inline-flex h-10 w-10 items-center justify-center rounded-md text-[var(--ks-charcoal)] transition hover:bg-[var(--ks-primary-soft)] hover:text-[var(--ks-primary-dark)]"
+		@click="searchOpen = ! searchOpen; advancedSearch = false; megaOpen = false; aboutOpen = false; userOpen = false"
+		aria-label="Open search"
+		:aria-expanded="searchOpen.toString()"
+	>
+		<i class="fa-solid fa-magnifying-glass text-sm"></i>
+	</button>
+
+	<div
+		x-cloak
+		x-show="searchOpen"
+		x-transition:enter="ks-fade-enter"
+		x-transition:enter-start="opacity-0"
+		x-transition:enter-end="opacity-100"
+		x-transition:leave="ks-fade-leave"
+		x-transition:leave-start="opacity-100"
+		x-transition:leave-end="opacity-0"
+		class="absolute right-0 top-full z-50 mt-3 w-[390px] overflow-hidden rounded-md border border-[var(--ks-border)] bg-white shadow-2xl"
+	>
+		<div
+			class="bg-linear-to-br border-b border-[var(--ks-border)] from-[var(--ks-warm-cream)] via-white to-[var(--ks-rice-beige)] p-4"
+		>
+			<p class="text-label font-black uppercase tracking-[0.16em] text-[var(--ks-primary-dark)]">
+				Product search
+			</p>
+
+			<h3 class="mt-1 text-lg font-black text-[var(--ks-charcoal)]">
+				Find groceries faster
+			</h3>
+
+			<p class="mt-1 text-label leading-5 text-[var(--ks-text-muted)]">
+				Start with a keyword search or open advanced filters.
+			</p>
+		</div>
+
+		<form
+			method="GET"
+			data-shop="1"
+			class="p-4"
+		>
+			<div class="flex gap-2">
+				<div class="min-w-0 flex-1">
+					<div>
+			<label
+			for="header-search"
+			class="mb-2 block text-body font-bold text-slate-700"
+		>
+			Search keyword
+
+					</label>
+	
+	<div class="relative">
+		
+		<input
+			id="header-search"
+			name="q"
+			type="search"
+			value=""
+			placeholder="Search rice, spices, noodles..."
+															class="w-full rounded-md border bg-white px-4 py-3 text-body font-semibold text-slate-900 outline-none transition placeholder:text-slate-400 focus:ring-2 border-slate-300 focus:border-[#7C1F1F] focus:ring-[#7C1F1F]/10"
+		>
+
+			</div>
+
+	
+	</div>
+				</div>
+
+				<button
+					type="submit"
+					class="text-white! inline-flex items-center justify-center self-end rounded-md bg-[var(--ks-primary-dark)] px-4 py-3 text-body font-black transition hover:bg-[var(--ks-primary-deep)]"
+					aria-label="Search products"
+				>
+					<i class="fa-solid fa-magnifying-glass text-sm"></i>
+				</button>
+			</div>
+
+			<div
+				x-cloak
+				x-show="advancedSearch"
+				x-transition:enter="ks-fade-enter"
+				x-transition:enter-start="opacity-0"
+				x-transition:enter-end="opacity-100"
+				x-transition:leave="ks-fade-leave"
+				x-transition:leave-start="opacity-100"
+				x-transition:leave-end="opacity-0"
+				class="mt-4 space-y-4 rounded-md border border-[var(--ks-border)] bg-[var(--ks-warm-cream)] p-4"
+			>
+				<div>
+			<label
+			for="header-search-category"
+			class="mb-2 block text-body font-bold text-slate-700"
+		>
+			Category
+
+					</label>
+	
+	<select
+		id="header-search-category"
+		name="category"
+								class="w-full rounded-md border bg-white px-4 py-3 text-body font-semibold text-slate-900 outline-none transition focus:ring-2 border-slate-300 focus:border-[#7C1F1F] focus:ring-[#7C1F1F]/10"
+	>
+					<option value="">
+				All categories
+			</option>
+		
+					
+			<option
+				value="Rice and Grains"
+											>
+				Rice and Grains
+			</option>
+					
+			<option
+				value="Lentils and Beans"
+											>
+				Lentils and Beans
+			</option>
+					
+			<option
+				value="Spices and Masala"
+											>
+				Spices and Masala
+			</option>
+					
+			<option
+				value="Oil and Ghee"
+											>
+				Oil and Ghee
+			</option>
+					
+			<option
+				value="Noodles and Instant Food"
+											>
+				Noodles and Instant Food
+			</option>
+					
+			<option
+				value="Pickles and Chutney"
+											>
+				Pickles and Chutney
+			</option>
+					
+			<option
+				value="Snacks and Sweets"
+											>
+				Snacks and Sweets
+			</option>
+					
+			<option
+				value="Tea and Drinks"
+											>
+				Tea and Drinks
+			</option>
+					
+			<option
+				value="Flour and Cooking Essentials"
+											>
+				Flour and Cooking Essentials
+			</option>
+					
+			<option
+				value="Frozen Food"
+											>
+				Frozen Food
+			</option>
+					
+			<option
+				value="Fresh Items"
+											>
+				Fresh Items
+			</option>
+					
+			<option
+				value="Puja and Festival Items"
+											>
+				Puja and Festival Items
+			</option>
+			</select>
+
+	
+	</div>
+
+				<div>
+			<label
+			for="header-search-brand"
+			class="mb-2 block text-body font-bold text-slate-700"
+		>
+			Brand
+
+					</label>
+	
+	<select
+		id="header-search-brand"
+		name="brand"
+								class="w-full rounded-md border bg-white px-4 py-3 text-body font-semibold text-slate-900 outline-none transition focus:ring-2 border-slate-300 focus:border-[#7C1F1F] focus:ring-[#7C1F1F]/10"
+	>
+					<option value="">
+				All brands
+			</option>
+		
+					
+			<option
+				value="KTM"
+											>
+				KTM
+			</option>
+					
+			<option
+				value="Diyo"
+											>
+				Diyo
+			</option>
+					
+			<option
+				value="Kasthamandap"
+											>
+				Kasthamandap
+			</option>
+					
+			<option
+				value="Everest"
+											>
+				Everest
+			</option>
+					
+			<option
+				value="Himalaya"
+											>
+				Himalaya
+			</option>
+					
+			<option
+				value="Patan"
+											>
+				Patan
+			</option>
+			</select>
+
+	
+	</div>
+
+				<div>
+			<label
+			for="header-search-sort"
+			class="mb-2 block text-body font-bold text-slate-700"
+		>
+			Sort by
+
+					</label>
+	
+	<select
+		id="header-search-sort"
+		name="sort"
+								class="w-full rounded-md border bg-white px-4 py-3 text-body font-semibold text-slate-900 outline-none transition focus:ring-2 border-slate-300 focus:border-[#7C1F1F] focus:ring-[#7C1F1F]/10"
+	>
+		
+					
+			<option
+				value="latest"
+				selected							>
+				Latest
+			</option>
+					
+			<option
+				value="price_low"
+											>
+				Price: low to high
+			</option>
+					
+			<option
+				value="price_high"
+											>
+				Price: high to low
+			</option>
+					
+			<option
+				value="name"
+											>
+				Name
+			</option>
+			</select>
+
+	
+	</div>
+			</div>
+
+			<div class="mt-4 flex items-center justify-between gap-4">
+				<button
+					type="button"
+					class="text-body font-black text-[var(--ks-primary-dark)] transition hover:text-[var(--ks-primary-deep)]"
+					@click="advancedSearch = ! advancedSearch"
+				>
+					<span x-show="! advancedSearch">
+						Advanced search
+					</span>
+
+					<span
+						x-cloak
+						x-show="advancedSearch"
+					>
+						Simple search
+					</span>
+				</button>
+
+				<a
+					href="/kastha/shop/"
+					class="text-body font-bold text-[var(--ks-text-muted)] transition hover:text-[var(--ks-charcoal)]"
+				>
+					View all products
+				</a>
+			</div>
+		</form>
+	</div>
+</div>
+
+					<button
+	type="button"
+	class="ks-press inline-flex h-11 w-11 items-center justify-center rounded-md bg-[var(--ks-primary-dark)] text-white shadow-sm transition-colors hover:bg-[var(--ks-primary-deep)] lg:hidden"
+	aria-label="Open mobile menu"
+	@click="mobileOpen = true; megaOpen = false; aboutOpen = false; userOpen = false; searchOpen = false"
+>
+	<i class="fa-solid fa-bars text-base"></i>
+</button>
+				</div>
+			</div>
+
+		</div>
+</div>
+
+	<template x-teleport="body">
+	<div
+		x-cloak
+		x-show="mobileOpen"
+		x-transition:enter="ks-fade-enter"
+		x-transition:enter-start="opacity-0"
+		x-transition:enter-end="opacity-100"
+		x-transition:leave="ks-fade-leave"
+		x-transition:leave-start="opacity-100"
+		x-transition:leave-end="opacity-0"
+		class="fixed inset-0 z-[80] bg-[var(--ks-charcoal)]/60 backdrop-blur-sm lg:hidden"
+		@click="mobileOpen = false"
+	>
+		<div
+			x-show="mobileOpen"
+			x-trap.inert.noscroll="mobileOpen"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="mobile-menu-title"
+			x-transition:enter="ks-motion-enter"
+			x-transition:enter-start="translate-x-full opacity-0"
+			x-transition:enter-end="translate-x-0 opacity-100"
+			x-transition:leave="ks-motion-leave"
+			x-transition:leave-start="translate-x-0 opacity-100"
+			x-transition:leave-end="translate-x-full opacity-0"
+			class="ks-motion-panel ml-auto flex h-full w-full max-w-md flex-col overflow-hidden bg-white shadow-2xl"
+			@click.stop
+		>
+			
+			<div class="bg-linear-to-br border-b border-[var(--ks-sand-border)] from-[var(--ks-primary-dark)] via-[var(--ks-primary-dark)] to-[var(--ks-charcoal)] p-5 text-white">
+				<div class="flex items-center justify-between gap-4">
+					<a
+						href="/kastha/"
+						class="inline-flex rounded-md bg-white p-2"
+						aria-label="Kasthamandap Lda. home"
+						@click="mobileOpen = false"
+					>
+													<img
+								src="/kastha/storage/business/01KTDMCS8YK1J30K5BD2WHNZA2.svg"
+								alt="Kasthamandap Supermecado"
+								class="h-12 w-auto object-contain"
+							>
+											</a>
+
+					<button
+						type="button"
+						class="flex h-11 w-11 items-center justify-center rounded-md bg-white/10 text-white transition hover:bg-white/20"
+						aria-label="Close mobile menu"
+						@click="mobileOpen = false"
+					>
+						<i class="fa-solid fa-xmark text-lg"></i>
+					</button>
+				</div>
+
+				<div class="mt-4">
+					<div
+		data-dropdown-align="start"
+		x-data="{
+    open: false,
+    dropdownStyle: '',
+
+    toggle() {
+        this.open = !this.open;
+
+        if (this.open) {
+            this.positionDropdown();
+        }
+    },
+
+    close() {
+        this.open = false;
+    },
+
+    positionDropdown() {
+        this.$nextTick(() => {
+            const rect = this.$refs.trigger.getBoundingClientRect();
+            const width = Math.min(160, window.innerWidth - 16);
+            const container = this.$refs.trigger.closest('[data-dropdown-align]');
+            const start = container.dataset.dropdownAlign === 'start';
+            const left = Math.max(8, Math.min(start ? rect.left : rect.right - width, window.innerWidth - width - 8));
+            const origin = start ? container.getBoundingClientRect() : { left: 0, top: 0 };
+
+            this.dropdownStyle = `
+						position: ${start ? 'absolute' : 'fixed'};
+						top: ${rect.bottom - origin.top + 8}px;
+						left: ${left - origin.left}px;
+						width: ${width}px;
+					`;
+        });
+    },
+}"
+		x-on:resize.window="open && positionDropdown()"
+		x-on:scroll.window="open && positionDropdown()"
+		@click.outside="close()"
+		class="relative inline-flex justify-start"
+	>
+		<button
+			x-ref="trigger"
+			type="button"
+			class="inline-flex items-center gap-1 text-label font-black transition"
+			x-on:click="toggle()"
+			aria-label="Change language"
+			:aria-expanded="open.toString()"
+		>
+			<img
+				src="/kastha/images/flags/gb.svg"
+				alt="English"
+				class="h-4 w-4 rounded-full object-cover"
+			/>
+
+			<span>
+				En
+			</span>
+
+			
+		</button>
+
+					<div
+				x-cloak
+				x-show="open"
+				x-transition:enter="ks-fade-enter"
+				x-transition:enter-start="opacity-0"
+				x-transition:enter-end="opacity-100"
+				x-transition:leave="ks-fade-leave"
+				x-transition:leave-start="opacity-100"
+				x-transition:leave-end="opacity-0"
+				x-bind:style="dropdownStyle"
+				class="z-[100] gap-1.5 overflow-hidden rounded-md border border-slate-200 bg-white shadow-xl"
+				x-on:click.outside="close()"
+			>
+									<a
+						href="/kastha/faq/"
+						class="flex items-center gap-2 rounded-md px-3 py-2 text-body font-semibold text-slate-700 hover:bg-slate-100"
+					>
+						<img
+							src="/kastha/images/flags/gb.svg"
+							alt="English"
+							class="h-4 w-4 rounded-full object-cover"
+						>
+
+						<span>
+							English
+						</span>
+					</a>
+									<a
+						href="/kastha/pt/faq/"
+						class="flex items-center gap-2 rounded-md px-3 py-2 text-body font-semibold text-slate-700 hover:bg-slate-100"
+					>
+						<img
+							src="/kastha/images/flags/pt.svg"
+							alt="Portuguese"
+							class="h-4 w-4 rounded-full object-cover"
+						>
+
+						<span>
+							Português
+						</span>
+					</a>
+							</div>
+			</div>
+				</div>
+
+				<div class="mt-5">
+					<p class="text-label font-black uppercase tracking-[0.18em] text-[var(--ks-festive-gold)]">
+						Grocery shopping made easy
+					</p>
+
+					<h2 id="mobile-menu-title" class="text-white! mt-2 text-2xl font-black leading-tight">
+						Nepali and Asian groceries in Portugal
+					</h2>
+
+					<div class="mt-4 grid grid-cols-3 gap-2">
+						<div class="rounded-md bg-white/10 p-3 text-center">
+							<p class="text-body font-black text-[var(--ks-festive-gold)]">
+								Shop
+							</p>
+
+							<p class="mt-1 text-fine text-[var(--ks-warm-cream)]">
+								Products
+							</p>
+						</div>
+
+						<div class="rounded-md bg-white/10 p-3 text-center">
+							<p class="text-body font-black text-[var(--ks-festive-gold)]">
+								Diyo
+							</p>
+
+							<p class="mt-1 text-fine text-[var(--ks-warm-cream)]">
+								Brand
+							</p>
+						</div>
+
+						<div class="rounded-md bg-white/10 p-3 text-center">
+							<p class="text-body font-black text-[var(--ks-festive-gold)]">
+								Pickup
+							</p>
+
+							<p class="mt-1 text-fine text-[var(--ks-warm-cream)]">
+								Lisbon
+							</p>
+						</div>
+					</div>
+				</div>
+			</div>
+
+			
+			<div class="flex-1 overflow-y-auto px-5 py-5">
+				
+				<div class="grid grid-cols-2 gap-3">
+					<a
+						href="/kastha/shop/"
+						class="rounded-md bg-[var(--ks-charcoal)] p-4 text-white shadow-sm"
+						@click="mobileOpen = false"
+					>
+						<div class="flex h-10 w-10 items-center justify-center rounded-md bg-white/10">
+							<i class="fa-solid fa-magnifying-glass text-sm text-white"></i>
+						</div>
+
+						<p class="mt-4 text-body font-black text-white">
+							Search
+						</p>
+
+						<p class="mt-1 text-label leading-5 text-[var(--ks-rice-beige)]">
+							Find products.
+						</p>
+					</a>
+
+					<a
+						href="/kastha/track-order/"
+						class="rounded-md bg-[var(--ks-primary-dark)] p-4 text-white shadow-sm"
+						@click="mobileOpen = false"
+					>
+						<div class="flex h-10 w-10 items-center justify-center rounded-md bg-white/10">
+							<i class="fa-solid fa-truck-fast text-sm text-white"></i>
+						</div>
+
+						<p class="mt-4 text-body font-black text-white">
+							Track
+						</p>
+
+						<p class="mt-1 text-label leading-5 text-[var(--ks-warm-cream)]">
+							Order status.
+						</p>
+					</a>
+				</div>
+
+				
+				<div class="mt-5 space-y-2">
+					<a
+						href="/kastha/"
+						class="flex items-center justify-between rounded-md border border-slate-200 bg-white px-4 py-3 text-body font-black text-slate-900"
+						@click="mobileOpen = false"
+					>
+						<span class="inline-flex items-center gap-3">
+							<i class="fa-solid fa-house text-[var(--ks-primary-dark)]"></i>
+							Home
+						</span>
+
+						<i class="fa-solid fa-arrow-right text-xs text-slate-400"></i>
+					</a>
+
+					<a
+						href="/kastha/diyo/"
+						class="flex items-center justify-between rounded-md border border-[var(--ks-diyo-green-border)] bg-[var(--ks-diyo-green-soft)] px-4 py-3 text-body font-black text-[var(--ks-diyo-green-dark)]"
+						@click="mobileOpen = false"
+					>
+						<span class="inline-flex items-center gap-3">
+							<i class="fa-solid fa-certificate text-[var(--ks-diyo-green-dark)]"></i>
+							Diyo home brand
+						</span>
+
+						<i class="fa-solid fa-arrow-right text-xs text-[var(--ks-diyo-green-dark)]"></i>
+					</a>
+				</div>
+
+				
+				
+				<div class="mt-5 overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm">
+					<button
+						type="button"
+						class="flex w-full items-center justify-between bg-slate-50 px-5 py-4 text-left"
+						@click="mobileShopOpen = ! mobileShopOpen"
+					>
+						<span>
+							<span class="block text-label font-black uppercase tracking-[0.16em] text-[var(--ks-primary-dark)]">
+								Shop
+							</span>
+
+							<span class="mt-1 block text-lg font-black text-[var(--ks-charcoal)]">
+								Browse categories
+							</span>
+						</span>
+
+						<i
+							class="fa-solid fa-chevron-down text-sm text-slate-500 transition-transform duration-200"
+							:class="{ 'rotate-180': mobileShopOpen }"
+						></i>
+					</button>
+
+					<div
+						x-cloak
+						x-show="mobileShopOpen"
+						x-transition.opacity.duration.150ms
+						class="border-t border-slate-200"
+					>
+						<div class="max-h-[420px] space-y-2 overflow-y-auto p-3">
+							<template
+								x-for="category in categories"
+								:key="category.id"
+							>
+								<a
+									:href="category.href"
+									class="group flex items-center gap-3 rounded-md p-3 transition hover:bg-slate-50"
+									@click="mobileOpen = false"
+								>
+									<span class="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-md bg-[var(--ks-warm-cream)]">
+										<img
+											:src="category.image"
+											:alt="category.name"
+											class="h-full w-full object-contain p-2"
+										>
+									</span>
+
+									<span class="min-w-0 flex-1">
+										<span
+											class="block truncate text-body font-black text-[var(--ks-charcoal)]"
+											x-text="category.name"
+										></span>
+
+										<span class="mt-0.5 block text-label text-slate-400">
+											<span x-text="category.products_count"></span>
+											products
+										</span>
+									</span>
+
+									<i
+										class="fa-solid fa-arrow-right text-xs text-slate-400 transition group-hover:translate-x-1 group-hover:text-[var(--ks-primary-dark)]"
+									></i>
+								</a>
+							</template>
+						</div>
+
+						<div class="border-t border-slate-200 p-3">
+							<a
+								href="/kastha/shop/"
+								class="flex items-center justify-center rounded-md bg-[var(--ks-primary-dark)] px-4 py-3 text-body font-black text-white"
+								@click="mobileOpen = false"
+							>
+								View all products
+							</a>
+						</div>
+					</div>
+				</div>
+
+				
+				<div class="mt-5 overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm">
+					<button
+						type="button"
+						class="flex w-full items-center justify-between bg-white px-5 py-4 text-left"
+						@click="mobileAboutOpen = ! mobileAboutOpen"
+					>
+						<span>
+							<span class="block text-label font-black uppercase tracking-[0.16em] text-[var(--ks-primary-dark)]">
+								About
+							</span>
+
+							<span class="mt-1 block text-lg font-black text-[var(--ks-charcoal)]">
+								Store information
+							</span>
+						</span>
+
+						<i
+							class="fa-solid fa-chevron-down text-sm text-slate-500 transition-transform duration-200"
+							:class="{ 'rotate-180': mobileAboutOpen }"
+						></i>
+					</button>
+
+					<div
+						x-cloak
+						x-show="mobileAboutOpen"
+						x-transition.opacity.duration.150ms
+						class="border-t border-slate-200 p-3"
+					>
+						<div class="space-y-2">
+							<a
+	href="/kastha/about/"
+		class="group flex items-start gap-3 rounded-md p-3 transition hover:bg-slate-50" x-on:click="mobileOpen = false"
+>
+			<span class="bg-[var(--ks-primary-soft)] text-[var(--ks-primary-dark)] flex h-10 w-10 shrink-0 items-center justify-center rounded-md">
+			<i class="fa-solid fa-store text-sm"></i>
+		</span>
+	
+	<span class="min-w-0">
+		<span class="block text-body font-black text-[var(--ks-charcoal)] transition group-hover:text-[var(--ks-primary-dark)]">
+			About Kasthamandap
+		</span>
+
+					<span class="mt-1 block text-label leading-5 text-slate-500">
+				Learn about our Lisbon grocery store.
+			</span>
+			</span>
+</a>
+
+							<a
+	href="/kastha/delivery/"
+		class="group flex items-start gap-3 rounded-md p-3 transition hover:bg-slate-50" x-on:click="mobileOpen = false"
+>
+			<span class="bg-slate-100 text-slate-700 flex h-10 w-10 shrink-0 items-center justify-center rounded-md">
+			<i class="fa-solid fa-truck-fast text-sm"></i>
+		</span>
+	
+	<span class="min-w-0">
+		<span class="block text-body font-black text-[var(--ks-charcoal)] transition group-hover:text-[var(--ks-primary-dark)]">
+			Delivery &amp; pickup
+		</span>
+
+					<span class="mt-1 block text-label leading-5 text-slate-500">
+				Portugal delivery and Lisbon pickup info.
+			</span>
+			</span>
+</a>
+
+							<a
+	href="/kastha/faq/"
+		class="group flex items-start gap-3 rounded-md p-3 transition hover:bg-slate-50" x-on:click="mobileOpen = false"
+>
+			<span class="bg-slate-100 text-slate-700 flex h-10 w-10 shrink-0 items-center justify-center rounded-md">
+			<i class="fa-solid fa-circle-question text-sm"></i>
+		</span>
+	
+	<span class="min-w-0">
+		<span class="block text-body font-black text-[var(--ks-charcoal)] transition group-hover:text-[var(--ks-primary-dark)]">
+			FAQ
+		</span>
+
+					<span class="mt-1 block text-label leading-5 text-slate-500">
+				Common order and product questions.
+			</span>
+			</span>
+</a>
+
+							<a
+	href="https://wa.me/351920166367"
+		class="group flex items-start gap-3 rounded-md p-3 transition hover:bg-slate-50" x-on:click="mobileOpen = false"
+>
+			<span class="bg-[var(--ks-fresh-soft)] text-[var(--ks-fresh)] flex h-10 w-10 shrink-0 items-center justify-center rounded-md">
+			<i class="fa-solid fa-headset text-sm"></i>
+		</span>
+	
+	<span class="min-w-0">
+		<span class="block text-body font-black text-[var(--ks-charcoal)] transition group-hover:text-[var(--ks-primary-dark)]">
+			Contact the store
+		</span>
+
+					<span class="mt-1 block text-label leading-5 text-slate-500">
+				Call, email, WhatsApp, or visit us.
+			</span>
+			</span>
+</a>
+						</div>
+					</div>
+				</div>
+
+				
+				<div class="mt-5 grid grid-cols-2 gap-3">
+					<a
+						href="/kastha/offers/"
+						class="rounded-md border border-slate-200 bg-white p-4"
+						@click="mobileOpen = false"
+					>
+						<i class="fa-solid fa-tags text-[var(--ks-primary-dark)]"></i>
+
+						<p class="mt-3 text-body font-black text-[var(--ks-charcoal)]">
+							Offers
+						</p>
+
+						<p class="mt-1 text-label text-slate-500">
+							Deals and promos
+						</p>
+					</a>
+
+					<a
+						href="/kastha/new-arrivals/"
+						class="rounded-md border border-slate-200 bg-white p-4"
+						@click="mobileOpen = false"
+					>
+						<i class="fa-solid fa-sparkles text-amber-600"></i>
+
+						<p class="mt-3 text-body font-black text-[var(--ks-charcoal)]">
+							New arrivals
+						</p>
+
+						<p class="mt-1 text-label text-slate-500">
+							Recently added
+						</p>
+					</a>
+				</div>
+			</div>
+
+			
+			<div class="border-t border-slate-200 bg-white p-4">
+									<div class="grid grid-cols-2 gap-3">
+						<a
+							href="/kastha/login/"
+							class="flex items-center justify-center rounded-md bg-[var(--ks-charcoal)] px-5 py-3 text-sm font-black text-white"
+							@click="mobileOpen = false"
+						>
+							Login
+						</a>
+
+						<a
+							href="/kastha/register/"
+							class="flex items-center justify-center rounded-md border border-slate-300 px-5 py-3 text-sm font-black text-slate-800"
+							@click="mobileOpen = false"
+						>
+							Register
+						</a>
+					</div>
+							</div>
+		</div>
+	</div>
+</template>
+</header>
+
+	<main>
+		<section class="ks-page-hero ks-page-hero--aurora">
+	<div class="ks-page-hero__background">
+		<div class="ks-page-hero__base"></div>
+		<div class="ks-page-hero__glow ks-page-hero__glow--one"></div>
+		<div class="ks-page-hero__glow ks-page-hero__glow--two"></div>
+		<div class="ks-page-hero__glow ks-page-hero__glow--three"></div>
+		<div class="ks-page-hero__depth"></div>
+	</div>
+
+	<div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-[1500px]">
+	<div class="lg:py-18 relative py-14 sm:py-16">
+			<div class="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
+				<div class="max-w-4xl">
+											<span class="ks-badge ks-badge--featured">
+	Help centre
+</span>
+					
+					<h1 class="ks-page-hero__title">
+						Frequently Asked Question
+					</h1>
+
+											<p class="ks-page-hero__description">
+							Answers to common questions about shopping, pickup, delivery, payment, and orders.
+						</p>
+					
+											<div class="mt-7">
+							<div class="flex flex-wrap gap-3">
+			<span
+	class="inline-flex items-center rounded-md px-4 py-2 text-body font-bold bg-white/10 text-white backdrop-blur"
+>
+	Kasthamandap information
+</span>
+
+			<span
+	class="inline-flex items-center rounded-md px-4 py-2 text-body font-bold bg-amber-400 text-[var(--ks-charcoal)]"
+>
+	Customer support
+</span>
+
+			<span
+	class="inline-flex items-center rounded-md px-4 py-2 text-body font-bold bg-white/10 text-white backdrop-blur"
+>
+	Portugal grocery service
+</span>
+		</div>
+						</div>
+									</div>
+
+							</div>
+		</div>
+</div>
+</section>
+
+	<section class="bg-slate-50 py-10 sm:py-14 lg:py-16">
+		<div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-[1500px]">
+	<div class="grid gap-8 lg:grid-cols-[340px_1fr]">
+				<aside class="h-fit space-y-5 lg:sticky lg:top-32">
+					<div class="rounded-md border border-slate-200 bg-white p-5 shadow-sm">
+						<h2 class="text-lg font-black text-[var(--ks-charcoal)]">
+							Need help?
+						</h2>
+
+						<p class="mt-2 text-body leading-6 text-slate-600">
+							Browse common questions or contact our team if you need help with products, delivery, pickup, or orders.
+						</p>
+
+						<a
+		href="/kastha/contact/"
+		class="ks-button rounded-md ks-button--primary ks-button--sm mt-4"
+	>
+		Contact us
+							<i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+	</a>
+					</div>
+
+					<div class="rounded-md border border-slate-200 bg-white p-5 shadow-sm">
+						<h2 class="text-lg font-black text-[var(--ks-charcoal)]">
+							Quick links
+						</h2>
+
+						<div class="mt-4 grid gap-2">
+							<a
+								href="/kastha/shop/"
+								class="flex items-center justify-between rounded-md border border-slate-200 px-4 py-3 text-body font-normal text-slate-800 transition hover:border-[var(--ks-primary-dark)] hover:bg-amber-50 hover:text-[var(--ks-primary-dark)]"
+							>
+								<span>
+									<i class="fa-solid fa-store mr-2 text-xs"></i>
+									Shop online
+								</span>
+
+								<i class="fa-solid fa-arrow-right text-xs"></i>
+							</a>
+
+							<a
+								href="/kastha/delivery/"
+								class="flex items-center justify-between rounded-md border border-slate-200 px-4 py-3 text-body font-normal text-slate-800 transition hover:border-[var(--ks-primary-dark)] hover:bg-amber-50 hover:text-[var(--ks-primary-dark)]"
+							>
+								<span>
+									<i class="fa-solid fa-truck-fast mr-2 text-xs"></i>
+									Delivery information
+								</span>
+
+								<i class="fa-solid fa-arrow-right text-xs"></i>
+							</a>
+
+							<a
+								href="/kastha/track-order/"
+								class="flex items-center justify-between rounded-md border border-slate-200 px-4 py-3 text-body font-normal text-slate-800 transition hover:border-[var(--ks-primary-dark)] hover:bg-amber-50 hover:text-[var(--ks-primary-dark)]"
+							>
+								<span>
+									<i class="fa-solid fa-box-open mr-2 text-xs"></i>
+									Track order
+								</span>
+
+								<i class="fa-solid fa-arrow-right text-xs"></i>
+							</a>
+						</div>
+					</div>
+				</aside>
+
+				<div class="space-y-5">
+											<div
+							x-data="{ openFaq: 1 }"
+							class="space-y-4"
+						>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 1,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 1 ? null : 1"
+										:aria-expanded="openFaq === 1 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													General
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												What is Kasthamandap Supermercado?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 1 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 1"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>Kasthamandap Supermecardo is a Nepali and Asian grocery supermarket based in Lisbon, Portugal. The website is designed to help customers browse products online, place orders, and choose delivery or local pickup.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 2,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 2 ? null : 2"
+										:aria-expanded="openFaq === 2 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Products
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												What kind of products can I buy from the website?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 2 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 2"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>The website focuses on Nepali, South Asian, and Asian grocery products. This may include rice and grains, lentils and beans, spices and masala, noodles, snacks, sweets, tea, drinks, flour, cooking essentials, puja/festival items, household items, and selected Diyo home-brand products.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 3,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 3 ? null : 3"
+										:aria-expanded="openFaq === 3 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Diyo
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												What is Diyo?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 3 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 3"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>Diyo is the store’s own home-brand product range. Diyo products are highlighted on the website with dedicated badges, filters, and a brand page so customers can find them easily.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 4,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 4 ? null : 4"
+										:aria-expanded="openFaq === 4 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Ordering
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												How do I place an order?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 4 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 4"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>You can browse the shop, open a product, choose the quantity, add it to your cart, and continue to checkout. At checkout, you can enter your details, choose delivery or pickup, review your order, and select a payment method.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 5,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 5 ? null : 5"
+										:aria-expanded="openFaq === 5 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Account
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												Do I need an account to place an order?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 5 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 5"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>The website is planned to support customer accounts and may also support guest checkout if enabled by the store. Creating an account makes it easier to view order history, manage saved addresses, and place future orders faster.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 6,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 6 ? null : 6"
+										:aria-expanded="openFaq === 6 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Delivery
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												Do you deliver across Portugal?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 6 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 6"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>The launch version of the website is focused on Portugal delivery. Delivery availability and fees may depend on your address, delivery zone, and order value. The final delivery cost should be shown or confirmed during checkout.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 7,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 7 ? null : 7"
+										:aria-expanded="openFaq === 7 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Delivery
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												How much is the delivery fee?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 7 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 7"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>Delivery fees are managed by the store and may vary depending on location, order value, or delivery rules. Please check the delivery information during checkout, or contact the store if you are unsure.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 8,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 8 ? null : 8"
+										:aria-expanded="openFaq === 8 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Pickup
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												Can I pick up my order from the Lisbon store?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 8 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 8"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>Yes, local pickup from the Lisbon store is planned. When pickup is available, you can select the pickup option during checkout and follow the pickup instructions shown with your order.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 9,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 9 ? null : 9"
+										:aria-expanded="openFaq === 9 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Pickup
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												Can I pay when I pick up my order?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 9 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 9"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>Payment at pickup depends on the store’s current checkout settings. If the option is enabled, it will appear during checkout for pickup orders. Otherwise, online payment may be required before the order is processed.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 10,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 10 ? null : 10"
+										:aria-expanded="openFaq === 10 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Payment
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												What payment methods are available?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 10 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 10"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>Online card payment through Stripe is planned as the main payment method. Other payment options, such as payment at pickup, may be available only if enabled by the store.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 11,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 11 ? null : 11"
+										:aria-expanded="openFaq === 11 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Payment
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												Is online payment secure?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 11 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 11"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>Online payments are planned through Stripe, a secure payment provider. Sensitive card details are handled by Stripe and are not stored directly by the website.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 12,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 12 ? null : 12"
+										:aria-expanded="openFaq === 12 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Orders
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												How can I track my order?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 12 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 12"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>After placing an order, you can use the order confirmation details or the order tracking page to check the latest order status. Registered customers can also view their order history from their account area.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 13,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 13 ? null : 13"
+										:aria-expanded="openFaq === 13 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Orders
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												What do the order statuses mean?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 13 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 13"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>Order statuses help you understand the progress of your order. Common statuses include pending payment, paid, processing, ready for pickup, out for delivery, completed, cancelled, refunded, or failed payment.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 14,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 14 ? null : 14"
+										:aria-expanded="openFaq === 14 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Stock
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												What happens if a product is out of stock?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 14 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 14"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>If a product is out of stock, it may not be available to add to cart. If stock changes after an order is placed, the store team may contact you to confirm a replacement, adjustment, or refund where needed.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 15,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 15 ? null : 15"
+										:aria-expanded="openFaq === 15 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Receipts and invoices
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												Will I receive an order receipt or invoice?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 15 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 15"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>The website is designed to provide an order receipt or invoice-style order summary. Final invoice format and VAT details should follow the business and accountant-approved process.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 16,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 16 ? null : 16"
+										:aria-expanded="openFaq === 16 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Returns and refunds
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												Can I return or refund an item?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 16 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 16"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>Return and refund rules depend on the product type and store policy. For grocery, fresh, frozen, or perishable products, special rules may apply. Please contact the store as soon as possible if there is an issue with your order.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 17,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 17 ? null : 17"
+										:aria-expanded="openFaq === 17 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Wholesale
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												Do you offer wholesale or B2B pricing?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 17 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 17"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>Wholesale and B2B pricing may be considered for retailers, restaurants, or business customers in a later phase. If you are interested, please contact the store with your business details.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 18,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 18 ? null : 18"
+										:aria-expanded="openFaq === 18 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Support
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												How can I contact the store?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 18 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 18"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>You can contact the store through the contact page. Phone, email, WhatsApp, opening hours, and social media details should be shown on the website once confirmed by the business.</p>
+										</div>
+									</div>
+								</article>
+															<article
+									class="overflow-hidden rounded-md border border-slate-200 bg-white shadow-sm transition"
+									:class="{
+									    'border-[var(--ks-primary-dark)] ring-1 ring-[var(--ks-primary-dark)]/10': openFaq === 19,
+									}"
+								>
+									<button
+										type="button"
+										class="flex w-full items-start justify-between gap-4 p-5 text-left"
+										@click="openFaq = openFaq === 19 ? null : 19"
+										:aria-expanded="openFaq === 19 ? 'true' : 'false'"
+									>
+										<span>
+																							<span class="mb-2 block text-label font-black uppercase tracking-[0.18em] text-[var(--ks-primary-dark)]">
+													Language
+												</span>
+											
+											<span class="block text-body font-black text-[var(--ks-charcoal)] sm:text-lg">
+												Which languages does the website support?
+											</span>
+										</span>
+
+										<span
+											class="mt-1 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md bg-amber-50 text-[var(--ks-primary-dark)] transition duration-200"
+											:class="{ 'rotate-45 bg-[var(--ks-primary)] text-white!': openFaq === 19 }"
+										>
+											<i class="fa-solid fa-plus text-sm"></i>
+										</span>
+									</button>
+
+									<div
+										x-show="openFaq === 19"
+										x-collapse
+										x-cloak
+									>
+										<div class="ks-page-content border-t border-slate-100 px-5 pb-5 pt-4 text-body leading-7 text-slate-700">
+											<p>The website is being built translation-ready. English and Portuguese are the main launch languages, with the option to add more languages later if needed.</p>
+										</div>
+									</div>
+								</article>
+													</div>
+					
+					<section class="rounded-md bg-[var(--ks-primary)] p-6 text-white shadow-sm sm:p-8">
+						<div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+							<div>
+								<p class="text-label font-black uppercase tracking-[0.22em] text-amber-300">
+									Still need help?
+								</p>
+
+								<h2 class="text-white! mt-2 text-2xl font-black tracking-tight sm:text-3xl">
+									Contact our store team
+								</h2>
+
+								<p class="mt-3 max-w-2xl text-body leading-6 text-white/80">
+									Send us your question and our team will help with product availability, delivery, pickup, or order support.
+								</p>
+							</div>
+
+							<a
+		href="/kastha/contact/"
+		class="ks-button rounded-md ks-button--light ks-button--md"
+	>
+		Contact us
+								<i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+	</a>
+						</div>
+					</section>
+				</div>
+			</div>
+</div>
+	</section>
+	</main>
+
+	<footer class="bg-[var(--ks-masala-brown)] text-white">
+	
+	<div class="border-b border-white/10 bg-[var(--ks-primary)]">
+		<div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-[1500px]">
+	<div class="flex flex-col gap-5 py-5 lg:flex-row lg:items-center lg:justify-between">
+				<div>
+					<p class="text-label font-black uppercase tracking-[0.18em] text-amber-300">
+						Portugal delivery · Lisbon pickup · Diyo home brand
+					</p>
+
+					<p class="mt-1 text-body leading-6 text-amber-50">
+						Authentic Nepali and Asian groceries from our Lisbon store
+					</p>
+				</div>
+
+				<div class="flex flex-wrap gap-3">
+					<a
+		href="/kastha/shop/"
+		class="ks-button rounded-md ks-button--gold ks-button--sm"
+	>
+		<i class="fa-solid fa-store mr-2 text-xs"></i>
+						Shop now
+	</a>
+
+					<a
+		href="/kastha/track-order/"
+		class="ks-button rounded-md ks-button--light ks-button--sm"
+	>
+		<i class="fa-solid fa-truck-fast mr-2 text-xs"></i>
+						Track order
+	</a>
+
+											<a
+		href="https://wa.me/351920166367"
+		class="ks-button rounded-md ks-button--success ks-button--sm" target="_blank" rel="noopener noreferrer"
+	>
+		<svg
+			class="h-4 w-4 mr-1 h-4 w-4"
+			viewBox="0 0 24 24"
+			fill="currentColor"
+			aria-hidden="true"
+		>
+			<path
+				d="M12 2C6.7 2 2.4 6.2 2.4 11.4C2.4 13.1 2.9 14.7 3.7 16.1L2 22L8.1 20.4C9.3 21.1 10.6 21.4 12 21.4C17.3 21.4 21.6 17.2 21.6 12C21.6 6.8 17.3 2 12 2ZM12 19.7C10.7 19.7 9.5 19.4 8.4 18.8L8.1 18.6L4.5 19.5L5.5 16.1L5.3 15.7C4.5 14.5 4.1 13 4.1 11.5C4.1 7.2 7.6 3.7 12 3.7C16.4 3.7 19.9 7.2 19.9 11.5C19.9 15.8 16.4 19.7 12 19.7ZM16.3 13.8C16.1 13.7 15 13.2 14.8 13.1C14.6 13 14.4 13 14.2 13.2C14 13.5 13.6 13.9 13.5 14.1C13.4 14.3 13.2 14.3 13 14.2C12.8 14.1 12 13.8 11.1 13C10.4 12.4 9.9 11.6 9.8 11.4C9.7 11.2 9.8 11.1 9.9 11C10 10.9 10.1 10.7 10.2 10.6C10.3 10.5 10.3 10.4 10.4 10.2C10.5 10 10.4 9.9 10.4 9.8C10.3 9.7 9.8 8.6 9.6 8.1C9.4 7.6 9.2 7.7 9 7.7H8.5C8.3 7.7 8 7.8 7.8 8C7.6 8.2 7 8.8 7 9.9C7 11 7.8 12 7.9 12.2C8 12.4 9.5 14.8 11.8 15.8C14.1 16.8 14.1 16.5 14.6 16.5C15.1 16.4 16.1 15.9 16.3 15.3C16.5 14.7 16.5 14.1 16.5 14C16.5 14 16.5 13.9 16.3 13.8Z"
+			/>
+		</svg>
+								WhatsApp us
+	</a>
+									</div>
+			</div>
+</div>
+	</div>
+
+	<div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-[1500px]">
+	<div class="grid gap-10 py-12 lg:grid-cols-[1.2fr_1fr_0.8fr_0.9fr_1fr]">
+			
+			<div>
+				<a
+					href="/kastha/"
+					class="inline-flex"
+					aria-label="Kasthamandap Lda. home"
+				>
+											<img
+							src="/kastha/storage/business/01KTDMCS8YK1J30K5BD2WHNZA2.svg"
+							alt="Kasthamandap Supermecado"
+							class="h-20 w-auto rounded-md bg-white"
+						>
+									</a>
+
+				<p class="mt-5 max-w-sm text-body leading-6 text-slate-300">
+					Kasthamandap Lda. is a trusted Nepali and Asian grocery supermarket based in Lisbon, Portugal, offering everyday grocery essentials, Diyo home-brand products, and local pickup or delivery across Portugal.
+				</p>
+
+									<div class="mt-5 flex flex-wrap gap-3">
+													<a
+								href="https://www.facebook.com/kasthamandapsupermercado/"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="hover:text-white! flex h-10 w-10 items-center justify-center rounded-md border border-white/15 text-white transition hover:border-[var(--ks-primary)] hover:bg-[var(--ks-primary)]"
+								aria-label="Facebook"
+							>
+								<svg
+			class="h-4 w-4 h-6 w-6"
+			viewBox="0 0 24 24"
+			fill="currentColor"
+			aria-hidden="true"
+		>
+			<path d="M13.5 9H16V6H13.5C10.9 6 9 7.9 9 10.5V12H7V15H9V22H12V15H15L15.5 12H12V10.5C12 9.7 12.7 9 13.5 9Z" />
+		</svg>
+								</a>
+													<a
+								href="https://www.instagram.com/kasthamandap_mercado/"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="hover:text-white! flex h-10 w-10 items-center justify-center rounded-md border border-white/15 text-white transition hover:border-[var(--ks-primary)] hover:bg-[var(--ks-primary)]"
+								aria-label="Instagram"
+							>
+								<svg
+			class="h-4 w-4 h-6 w-6"
+			viewBox="0 0 24 24"
+			fill="none"
+			aria-hidden="true"
+		>
+			<rect
+				x="4"
+				y="4"
+				width="16"
+				height="16"
+				rx="5"
+				stroke="currentColor"
+				stroke-width="2"
+			/>
+			<circle
+				cx="12"
+				cy="12"
+				r="3.5"
+				stroke="currentColor"
+				stroke-width="2"
+			/>
+			<circle
+				cx="16.8"
+				cy="7.2"
+				r="1"
+				fill="currentColor"
+			/>
+		</svg>
+								</a>
+													<a
+								href="https://www.tiktok.com/@kastamandapsweet"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="hover:text-white! flex h-10 w-10 items-center justify-center rounded-md border border-white/15 text-white transition hover:border-[var(--ks-primary)] hover:bg-[var(--ks-primary)]"
+								aria-label="Tiktok"
+							>
+								<svg
+			class="h-4 w-4 h-6 w-6"
+			viewBox="0 0 24 24"
+			fill="currentColor"
+			aria-hidden="true"
+		>
+			<path
+				d="M16 3C16.3 5.4 17.8 7.1 20 7.5V10.5C18.5 10.5 17.1 10 16 9.1V15.5C16 19 13.5 21.5 10.1 21.5C7.1 21.5 4.8 19.3 4.8 16.5C4.8 13.4 7.2 11.2 10.4 11.2C10.8 11.2 11.2 11.2 11.5 11.3V14.5C11.2 14.4 10.8 14.3 10.4 14.3C8.9 14.3 7.9 15.2 7.9 16.5C7.9 17.8 8.8 18.7 10.1 18.7C11.6 18.7 12.8 17.6 12.8 15.7V3H16Z"
+			/>
+		</svg>
+								</a>
+													<a
+								href="https://wa.me/351920166367"
+								target="_blank"
+								rel="noopener noreferrer"
+								class="hover:text-white! flex h-10 w-10 items-center justify-center rounded-md border border-white/15 text-white transition hover:border-[var(--ks-primary)] hover:bg-[var(--ks-primary)]"
+								aria-label="Whatsapp"
+							>
+								<svg
+			class="h-4 w-4 h-6 w-6"
+			viewBox="0 0 24 24"
+			fill="currentColor"
+			aria-hidden="true"
+		>
+			<path
+				d="M12 2C6.7 2 2.4 6.2 2.4 11.4C2.4 13.1 2.9 14.7 3.7 16.1L2 22L8.1 20.4C9.3 21.1 10.6 21.4 12 21.4C17.3 21.4 21.6 17.2 21.6 12C21.6 6.8 17.3 2 12 2ZM12 19.7C10.7 19.7 9.5 19.4 8.4 18.8L8.1 18.6L4.5 19.5L5.5 16.1L5.3 15.7C4.5 14.5 4.1 13 4.1 11.5C4.1 7.2 7.6 3.7 12 3.7C16.4 3.7 19.9 7.2 19.9 11.5C19.9 15.8 16.4 19.7 12 19.7ZM16.3 13.8C16.1 13.7 15 13.2 14.8 13.1C14.6 13 14.4 13 14.2 13.2C14 13.5 13.6 13.9 13.5 14.1C13.4 14.3 13.2 14.3 13 14.2C12.8 14.1 12 13.8 11.1 13C10.4 12.4 9.9 11.6 9.8 11.4C9.7 11.2 9.8 11.1 9.9 11C10 10.9 10.1 10.7 10.2 10.6C10.3 10.5 10.3 10.4 10.4 10.2C10.5 10 10.4 9.9 10.4 9.8C10.3 9.7 9.8 8.6 9.6 8.1C9.4 7.6 9.2 7.7 9 7.7H8.5C8.3 7.7 8 7.8 7.8 8C7.6 8.2 7 8.8 7 9.9C7 11 7.8 12 7.9 12.2C8 12.4 9.5 14.8 11.8 15.8C14.1 16.8 14.1 16.5 14.6 16.5C15.1 16.4 16.1 15.9 16.3 15.3C16.5 14.7 16.5 14.1 16.5 14C16.5 14 16.5 13.9 16.3 13.8Z"
+			/>
+		</svg>
+								</a>
+											</div>
+							</div>
+
+			
+			<div>
+				<h3 class="text-sm font-black uppercase tracking-[0.18em] text-amber-300">
+					Store &amp; contact
+				</h3>
+
+				<div class="mt-5 space-y-4 text-body text-slate-300">
+											<p class="leading-6">
+							<span class="block font-bold text-white">Address</span>
+							Av. Alm. Reis 100, 1170-140 Lisboa, Portugal
+						</p>
+					
+											<p>
+							<span class="block font-bold text-white">Phone</span>
+							<a
+								href="tel:+351910996393"
+								class="transition hover:text-amber-300"
+							>
+								+351 910 996 393
+							</a>
+						</p>
+					
+											<p>
+							<span class="block font-bold text-white">Email</span>
+							<a
+								href="mailto:kasthamandapsupermercado@gmail.com"
+								class="transition hover:text-amber-300"
+							>
+								kasthamandapsupermercado@gmail.com
+							</a>
+						</p>
+					
+											<div class="rounded-md border p-4">
+							<span class="mb-3 block font-bold text-white">Store hours</span>
+
+							<div class="mt-1 space-y-1">
+																	<p class="flex justify-between">
+																					<span class="font-semibold text-slate-200">Monday</span>
+										
+										: 09:00 - 20:00
+									</p>
+																	<p class="flex justify-between">
+																					<span class="font-semibold text-slate-200">Tuesday</span>
+										
+										: 09:00 - 20:00
+									</p>
+																	<p class="flex justify-between">
+																					<span class="font-semibold text-slate-200">Wednesday</span>
+										
+										: 09:00 - 20:00
+									</p>
+																	<p class="flex justify-between">
+																					<span class="font-semibold text-slate-200">Thursday</span>
+										
+										: 09:00 - 20:00
+									</p>
+																	<p class="flex justify-between">
+																					<span class="font-semibold text-slate-200">Friday</span>
+										
+										: 09:00 - 20:00
+									</p>
+																	<p class="flex justify-between">
+																					<span class="font-semibold text-slate-200">Saturday</span>
+										
+										: 09:00 - 20:00
+									</p>
+																	<p class="flex justify-between">
+																					<span class="font-semibold text-slate-200">Sunday</span>
+										
+										: 10:00 - 18:00
+									</p>
+															</div>
+						</div>
+									</div>
+			</div>
+
+			
+			<div>
+				<h3 class="text-sm font-black uppercase tracking-[0.18em] text-amber-300">
+					Shop
+				</h3>
+
+				<ul class="mt-5 space-y-3 text-body text-slate-300">
+											<li>
+							<a
+								href="/kastha/shop/"
+								class="transition hover:text-amber-300"
+							>
+								All Products
+							</a>
+						</li>
+											<li>
+							<a
+								href="/kastha/new-arrivals/"
+								class="transition hover:text-amber-300"
+							>
+								New Arrivals
+							</a>
+						</li>
+											<li>
+							<a
+								href="/kastha/best-sellers/"
+								class="transition hover:text-amber-300"
+							>
+								Best Sellers
+							</a>
+						</li>
+											<li>
+							<a
+								href="/kastha/diyo/"
+								class="transition hover:text-amber-300"
+							>
+								Diyo Products
+							</a>
+						</li>
+											<li>
+							<a
+								href="/kastha/offers/"
+								class="transition hover:text-amber-300"
+							>
+								Offers &amp; Deals
+							</a>
+						</li>
+									</ul>
+			</div>
+
+			
+			<div>
+				<h3 class="text-sm font-black uppercase tracking-[0.18em] text-amber-300">
+					Customer support
+				</h3>
+
+				<ul class="mt-5 space-y-3 text-body text-slate-300">
+											<li>
+							<a
+								href="/kastha/track-order/"
+								class="transition hover:text-amber-300"
+							>
+								Track Your Order
+							</a>
+						</li>
+											<li>
+							<a
+								href="/kastha/contact/"
+								class="transition hover:text-amber-300"
+							>
+								Contact Us
+							</a>
+						</li>
+											<li>
+							<a
+								href="/kastha/faq/"
+								class="transition hover:text-amber-300"
+							>
+								FAQ
+							</a>
+						</li>
+											<li>
+							<a
+								href="/kastha/returns-and-refunds/"
+								class="transition hover:text-amber-300"
+							>
+								Orders &amp; Returns
+							</a>
+						</li>
+											<li>
+							<a
+								href="/kastha/delivery/"
+								class="transition hover:text-amber-300"
+							>
+								Shipping &amp; Delivery
+							</a>
+						</li>
+											<li>
+							<a
+								href="/kastha/payment-policy/"
+								class="transition hover:text-amber-300"
+							>
+								Payment Information
+							</a>
+						</li>
+											<li>
+							<a
+								href="/kastha/contact/"
+								class="transition hover:text-amber-300"
+							>
+								Product Help
+							</a>
+						</li>
+									</ul>
+			</div>
+
+			
+			<div>
+				<h3 class="text-sm font-black uppercase tracking-[0.18em] text-amber-300">
+					Delivery &amp; pickup
+				</h3>
+
+				<div class="mt-5 space-y-4">
+					<div class="rounded-md border border-white/10 bg-white/5 p-4">
+						<p class="font-black text-white">
+							Delivery across Portugal
+						</p>
+
+						<p class="mt-1 text-body leading-6 text-slate-300">
+							Portugal delivery is available based on your delivery area. Delivery fees are calculated at checkout. 
+						</p>
+					</div>
+
+					<div class="rounded-md border border-white/10 bg-white/5 p-4">
+						<p class="font-black text-white">
+							Local pickup in Lisbon
+						</p>
+
+						<p class="mt-1 text-body leading-6 text-slate-300">
+							Pickup from Av. Alm. Reis 100, 1170-140 Lisboa, Portugal once your order is prepared.
+						</p>
+					</div>
+
+					<div class="rounded-md border border-amber-300/30 bg-amber-300/10 p-4">
+						<p class="font-black text-amber-200">
+							Need help with an order?
+						</p>
+
+						<div class="mt-3 grid gap-2">
+							<a
+								href="/kastha/track-order/"
+								class="text-[var(--ks-primary-dark)]! inline-flex w-full items-center justify-center gap-2 rounded-md bg-white px-4 py-2 text-center text-body font-black transition hover:bg-[var(--ks-warm-cream)]"
+							>
+								<i class="fa-solid fa-truck-fast text-xs"></i>
+								Track order
+							</a>
+
+															<a
+									href="https://wa.me/351920166367"
+									target="_blank"
+									rel="noopener noreferrer"
+									class="inline-flex w-full items-center justify-center gap-2 rounded-md bg-[var(--ks-fresh)] px-4 py-2 text-body font-black text-white transition hover:bg-[var(--ks-diyo-green-dark)]"
+								>
+									<svg
+			class="h-4 w-4"
+			viewBox="0 0 24 24"
+			fill="currentColor"
+			aria-hidden="true"
+		>
+			<path
+				d="M12 2C6.7 2 2.4 6.2 2.4 11.4C2.4 13.1 2.9 14.7 3.7 16.1L2 22L8.1 20.4C9.3 21.1 10.6 21.4 12 21.4C17.3 21.4 21.6 17.2 21.6 12C21.6 6.8 17.3 2 12 2ZM12 19.7C10.7 19.7 9.5 19.4 8.4 18.8L8.1 18.6L4.5 19.5L5.5 16.1L5.3 15.7C4.5 14.5 4.1 13 4.1 11.5C4.1 7.2 7.6 3.7 12 3.7C16.4 3.7 19.9 7.2 19.9 11.5C19.9 15.8 16.4 19.7 12 19.7ZM16.3 13.8C16.1 13.7 15 13.2 14.8 13.1C14.6 13 14.4 13 14.2 13.2C14 13.5 13.6 13.9 13.5 14.1C13.4 14.3 13.2 14.3 13 14.2C12.8 14.1 12 13.8 11.1 13C10.4 12.4 9.9 11.6 9.8 11.4C9.7 11.2 9.8 11.1 9.9 11C10 10.9 10.1 10.7 10.2 10.6C10.3 10.5 10.3 10.4 10.4 10.2C10.5 10 10.4 9.9 10.4 9.8C10.3 9.7 9.8 8.6 9.6 8.1C9.4 7.6 9.2 7.7 9 7.7H8.5C8.3 7.7 8 7.8 7.8 8C7.6 8.2 7 8.8 7 9.9C7 11 7.8 12 7.9 12.2C8 12.4 9.5 14.8 11.8 15.8C14.1 16.8 14.1 16.5 14.6 16.5C15.1 16.4 16.1 15.9 16.3 15.3C16.5 14.7 16.5 14.1 16.5 14C16.5 14 16.5 13.9 16.3 13.8Z"
+			/>
+		</svg>
+										WhatsApp
+								</a>
+													</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+		
+		<div class="grid gap-6 border-t border-white/10 py-8 lg:grid-cols-[1fr_1fr] lg:items-center">
+			<div>
+				<h3 class="text-sm font-black uppercase tracking-[0.18em] text-amber-300">
+					Payment options
+				</h3>
+
+				<p class="mt-2 max-w-xl text-body leading-6 text-slate-300">
+					Online payment options will be activated before launch. Current checkout stores your preferred payment option for order preparation.
+				</p>
+
+				<div class="mt-4 flex flex-wrap gap-2">
+											<span class="flex h-10 w-24 items-center justify-center rounded-md border border-white/10 bg-white px-3 py-2">
+							<img
+								src="/kastha/storage/logos/visa.svg"
+								alt="Visa"
+								class="max-w-full"
+								loading="lazy"
+							>
+						</span>
+											<span class="flex h-10 w-24 items-center justify-center rounded-md border border-white/10 bg-white px-3 py-2">
+							<img
+								src="/kastha/storage/logos/mastercard.svg"
+								alt="Mastercard"
+								class="max-w-full"
+								loading="lazy"
+							>
+						</span>
+											<span class="flex h-10 w-24 items-center justify-center rounded-md border border-white/10 bg-white px-3 py-2">
+							<img
+								src="/kastha/storage/logos/mbway.svg"
+								alt="MB WAY"
+								class="max-w-full"
+								loading="lazy"
+							>
+						</span>
+											<span class="flex h-10 w-24 items-center justify-center rounded-md border border-white/10 bg-white px-3 py-2">
+							<img
+								src="/kastha/storage/logos/multibanco.svg"
+								alt="Multibanco"
+								class="max-w-full"
+								loading="lazy"
+							>
+						</span>
+											<span class="flex h-10 w-24 items-center justify-center rounded-md border border-white/10 bg-white px-3 py-2">
+							<img
+								src="/kastha/storage/logos/apple-pay.svg"
+								alt="Apple Pay"
+								class="max-w-full"
+								loading="lazy"
+							>
+						</span>
+											<span class="flex h-10 w-24 items-center justify-center rounded-md border border-white/10 bg-white px-3 py-2">
+							<img
+								src="/kastha/storage/logos/google-pay.svg"
+								alt="Google Pay"
+								class="max-w-full"
+								loading="lazy"
+							>
+						</span>
+									</div>
+			</div>
+
+			<div class="rounded-md border border-white/10 bg-white/5 p-5 lg:justify-self-end">
+				<h3 class="text-sm font-black uppercase tracking-[0.18em] text-amber-300">
+					Stay close to the store
+				</h3>
+
+				<p class="mt-2 max-w-md text-body leading-6 text-slate-300">
+					Browse offers, new arrivals, and Diyo home-brand products. Newsletter signup can be connected later if needed.
+				</p>
+
+				<div class="mt-4 flex flex-wrap gap-3">
+					<a
+		href="/kastha/offers/"
+		class="ks-button rounded-md ks-button--gold ks-button--sm"
+	>
+		View offers
+	</a>
+
+					<a
+		href="/kastha/new-arrivals/"
+		class="ks-button rounded-md ks-button--light ks-button--sm"
+	>
+		New arrivals
+	</a>
+				</div>
+			</div>
+		</div>
+</div>
+
+	
+	<div class="border-t border-white/10 bg-[var(--ks-charcoal)]">
+		<div class="mx-auto w-full px-4 sm:px-6 lg:px-8 max-w-[1500px]">
+	<div class="grid gap-5 py-6 lg:grid-cols-[1fr_2fr] lg:items-center">
+				<div class="text-body leading-6 text-slate-300">
+					<p class="font-bold text-white">
+						Kasthamandap Lda.
+					</p>
+
+											<p>
+							NIF/VAT: To be confirmed
+						</p>
+					
+											<p>
+							Av. Alm. Reis 100, 1170-140 Lisboa, Portugal
+						</p>
+									</div>
+
+									<div class="flex flex-wrap gap-x-4 gap-y-2 text-body text-slate-300 lg:justify-end">
+													<a
+								href="/kastha/terms-and-conditions/"
+								 target="_blank" rel="noopener noreferrer" 								class="transition hover:text-amber-300"
+							>
+								Terms &amp; Conditions
+							</a>
+													<a
+								href="/kastha/privacy-policy/"
+								 target="_blank" rel="noopener noreferrer" 								class="transition hover:text-amber-300"
+							>
+								Privacy Policy
+							</a>
+													<a
+								href="/kastha/cookie-policy/"
+								 target="_blank" rel="noopener noreferrer" 								class="transition hover:text-amber-300"
+							>
+								Cookie Policy
+							</a>
+													<a
+								href="/kastha/returns-and-refunds/"
+								 target="_blank" rel="noopener noreferrer" 								class="transition hover:text-amber-300"
+							>
+								Returns &amp; Refunds
+							</a>
+													<a
+								href="/kastha/delivery/"
+								 target="_blank" rel="noopener noreferrer" 								class="transition hover:text-amber-300"
+							>
+								Delivery Information
+							</a>
+													<a
+								href="/kastha/payment-policy/"
+								 target="_blank" rel="noopener noreferrer" 								class="transition hover:text-amber-300"
+							>
+								Payment Information
+							</a>
+													<a
+								href="https://www.livroreclamacoes.pt/"
+								 target="_blank" rel="noopener noreferrer" 								class="transition hover:text-amber-300"
+							>
+								Livro de Reclamações
+							</a>
+											</div>
+							</div>
+
+			<div class="border-t border-white/10 py-5 text-label leading-6 text-slate-400">
+				<p>
+					© 2026 Kasthamandap Lda.. All rights reserved. The official business spelling, NIF/VAT number, invoice process, delivery fees and final policy wording must be confirmed before launch.
+				</p>
+			</div>
+</div>
+	</div>
+</footer>
+	<div
+		x-data
+		x-on:keydown.escape.window="$store.cart.open = false"
+	>
+		<div
+			class="sr-only"
+			role="status"
+			aria-live="polite"
+			aria-atomic="true"
+			x-text="$store.cart.toast ? $store.cart.toast + ' ' + 'Cart quantity: :count.'.replace(':count', $store.cart.totalQuantity) : ''"
+		></div>
+		<div
+			x-show="$store.cart.toast"
+			aria-hidden="true"
+			x-transition:enter="ks-fade-enter"
+			x-transition:enter-start="opacity-0"
+			x-transition:enter-end="opacity-100"
+			x-transition:leave="ks-fade-leave"
+			x-transition:leave-start="opacity-100"
+			x-transition:leave-end="opacity-0"
+			x-cloak
+			class="fixed bottom-24 left-1/2 z-40 w-[calc(100%-2rem)] max-w-sm -translate-x-1/2 rounded-md border border-emerald-200 bg-white px-4 py-3 text-body font-bold text-emerald-800 shadow-xl"
+		>
+			<div class="flex items-center gap-3">
+				<span class="flex h-9 w-9 items-center justify-center rounded-md bg-emerald-50 text-emerald-700">
+					<i class="fa-solid fa-circle-check text-sm"></i>
+				</span>
+
+				<span x-text="$store.cart.toast"></span>
+			</div>
+		</div>
+
+		<button
+			type="button"
+			x-show="!$store.cart.open"
+			x-transition:enter="ks-fade-enter"
+			x-transition:enter-start="opacity-0"
+			x-transition:enter-end="opacity-100"
+			x-transition:leave="ks-fade-leave"
+			x-transition:leave-start="opacity-100"
+			x-transition:leave-end="opacity-0"
+			x-on:click="$store.cart.open = true"
+			class="text-white! fixed bottom-5 left-1/2 z-40 flex -translate-x-1/2 items-center rounded-full bg-[var(--ks-primary-dark)] text-body font-black shadow-2xl ring-1 ring-white/20 transition hover:bg-[var(--ks-primary-deep)]"
+			:class="{
+			    'gap-3 px-4 py-3': $store.cart.totalQuantity > 0,
+			    'px-3 py-3': $store.cart.totalQuantity === 0,
+			    'ring-4 ring-amber-300/60': $store.cart.pulse
+			}"
+			aria-label="Open cart"
+		>
+			<span class="relative flex h-10 w-10 items-center justify-center rounded-full bg-white/70">
+				<i class="fa-solid fa-basket-shopping text-[var(--ks-primary-dark)]"></i>
+
+				<template x-if="$store.cart.totalQuantity > 0">
+					<span
+						class="absolute -right-2 -top-2 flex h-6 min-w-6 items-center justify-center rounded-full bg-amber-400 px-1 text-label font-black text-[var(--ks-charcoal)]"
+						x-text="$store.cart.totalQuantity"
+					></span>
+				</template>
+			</span>
+
+			<template x-if="$store.cart.totalQuantity > 0">
+				<span class="hidden sm:inline">
+					<span x-text="$store.cart.totalQuantity"></span>
+					<span
+						x-text="$store.cart.totalQuantity === 1 ? ' item · ' : ' items · '"></span>
+					<span x-text="$store.cart.subtotalFormatted"></span>
+				</span>
+			</template>
+
+			
+
+			
+		</button>
+
+		<div
+			x-show="$store.cart.open"
+			x-transition:enter="ks-fade-enter"
+			x-transition:enter-start="opacity-0"
+			x-transition:enter-end="opacity-100"
+			x-transition:leave="ks-fade-leave"
+			x-transition:leave-start="opacity-100"
+			x-transition:leave-end="opacity-0"
+			class="fixed inset-0 z-40 bg-[var(--ks-charcoal)]/40 backdrop-blur-sm"
+			x-on:click="$store.cart.open = false"
+			x-cloak
+		></div>
+
+		<aside
+			x-show="$store.cart.open"
+			x-trap.inert.noscroll="$store.cart.open"
+			role="dialog"
+			aria-modal="true"
+			aria-labelledby="cart-drawer-title"
+			x-transition:enter="ks-motion-enter"
+			x-transition:enter-start="translate-y-full opacity-0"
+			x-transition:enter-end="translate-y-0 opacity-100"
+			x-transition:leave="ks-motion-leave"
+			x-transition:leave-start="translate-y-0 opacity-100"
+			x-transition:leave-end="translate-y-full opacity-0"
+			class="ks-motion-panel fixed inset-x-0 bottom-0 z-50 mx-auto max-h-[88vh] max-w-5xl overflow-hidden rounded-t-md bg-white shadow-2xl"
+			aria-label="Shopping cart drawer"
+			x-cloak
+		>
+			<div class="flex max-h-[88vh] flex-col">
+				<div class="bg-linear-to-br border-b border-slate-200 from-[var(--ks-warm-cream)] via-white to-[var(--ks-rice-beige)] p-5 sm:p-6">
+					<div class="flex items-start justify-between gap-4">
+						<div>
+							<p class="text-label font-black uppercase tracking-[0.22em] text-[var(--ks-primary-dark)]">
+								Shopping cart
+							</p>
+
+							<h2 id="cart-drawer-title" class="mt-2 text-2xl font-black tracking-tight text-[var(--ks-charcoal)] sm:text-3xl">
+								Your grocery basket
+							</h2>
+
+							<p class="mt-2 text-body text-slate-600">
+								<template x-if="$store.cart.totalQuantity > 0">
+									<span>
+										<span x-text="$store.cart.totalQuantity"></span>
+										<span
+											x-text="$store.cart.totalQuantity === 1 ? ' item ready in your cart.' : ' items ready in your cart.'"></span>
+									</span>
+								</template>
+
+								<template x-if="$store.cart.totalQuantity === 0">
+									<span>
+										Your cart is empty. Start adding grocery essentials.
+									</span>
+								</template>
+							</p>
+						</div>
+
+						<button
+							type="button"
+							x-on:click="$store.cart.open = false"
+							class="hover:text-white! flex h-11 w-11 shrink-0 items-center justify-center rounded-md bg-white text-slate-700 shadow-sm transition hover:bg-[var(--ks-primary-dark)]"
+							aria-label="Hide cart"
+						>
+							<i class="fa-solid fa-chevron-down"></i>
+						</button>
+					</div>
+
+					<div
+						x-show="$store.cart.message"
+						x-transition
+						class="mt-5 rounded-md border border-emerald-200 bg-emerald-50 px-4 py-3 text-body font-bold text-emerald-800"
+					>
+						<i class="fa-solid fa-circle-check mr-2"></i>
+						<span x-text="$store.cart.message"></span>
+					</div>
+
+					<div
+						x-show="$store.cart.error"
+						x-transition
+						class="mt-5 rounded-md border border-red-200 bg-red-50 px-4 py-3 text-body font-bold text-red-700"
+					>
+						<i class="fa-solid fa-triangle-exclamation mr-2"></i>
+						<span x-text="$store.cart.error"></span>
+					</div>
+				</div>
+
+				<div class="flex-1 overflow-y-auto bg-slate-50 p-5 sm:p-6">
+					<div
+						x-show="$store.cart.items.length > 0"
+						class="space-y-4"
+					>
+						<div class="rounded-md border border-amber-200 bg-amber-50 p-5">
+		<div class="flex gap-4">
+			<div class="text-white! flex h-12 w-12 shrink-0 items-center justify-center rounded-md bg-[var(--ks-primary)]">
+				<i class="fa-solid fa-user-lock"></i>
+			</div>
+
+			<div class="min-w-0 flex-1">
+				<h3 class="text-base font-black text-[var(--ks-charcoal)]">
+					Save Your Cart
+				</h3>
+
+				<p class="mt-1 text-body leading-6 text-slate-700">
+					Log in or create an account so your grocery cart stays available when you come back.
+				</p>
+
+				<div class="mt-4 flex flex-wrap gap-2">
+					<a
+						href="/kastha/login/"
+						class="text-white! inline-flex items-center justify-center rounded-md bg-[var(--ks-primary)] px-4 py-2 text-xs font-black transition hover:bg-[var(--ks-primary-dark)]"
+					>
+						Login
+					</a>
+
+					<a
+						href="/kastha/register/"
+						class="inline-flex items-center justify-center rounded-md bg-white px-4 py-2 text-xs font-black text-[var(--ks-primary-dark)] shadow-sm transition hover:bg-amber-100"
+					>
+						Create account
+					</a>
+
+					<span class="inline-flex items-center justify-center rounded-md px-2 py-2 text-label font-bold text-amber-800">
+						or continue as guest
+					</span>
+				</div>
+			</div>
+		</div>
+	</div>
+
+						<template
+							x-for="item in $store.cart.items"
+							:key="item.id"
+						>
+							<div
+								class="grid grid-cols-[56px_1fr_auto] gap-3 overflow-hidden rounded-md border border-slate-200 bg-white p-3 shadow-sm"
+							>
+								<a
+									:href="item.product.url"
+									class="flex h-14 w-14 items-center justify-center rounded-md bg-amber-50 p-1.5"
+								>
+									<img
+										:src="item.product.image_url"
+										:alt="item.product.name"
+										class="h-full w-full object-contain"
+										loading="lazy"
+									>
+								</a>
+
+								<div class="min-w-0">
+									<p
+										class="truncate text-fine font-black uppercase tracking-[0.12em] text-slate-400"
+										x-text="item.product.brand"
+									></p>
+
+									<a
+										:href="item.product.url"
+										class="mt-0.5 line-clamp-2 block text-body font-black leading-5 text-[var(--ks-charcoal)] transition hover:text-[var(--ks-primary-dark)]"
+										x-text="item.product.name"
+									></a>
+
+									<template x-if="item.product.size">
+										<p
+											class="mt-0.5 text-label font-semibold text-slate-500"
+											x-text="item.product.size"
+										></p>
+									</template>
+
+									<p class="mt-2 text-label font-semibold text-slate-500">
+										Rate:
+										<span
+											class="font-black text-slate-800"
+											x-text="item.unit_price_formatted"
+										></span>
+										<span class="text-slate-400">
+											each
+										</span>
+									</p>
+
+									<template x-if="item.product.is_low_stock">
+										<p class="mt-2 rounded-md bg-amber-50 px-2.5 py-1.5 text-fine font-bold text-amber-800">
+											Only
+											<span x-text="item.product.stock_quantity"></span>
+											left in stock.
+										</p>
+									</template>
+								</div>
+
+								<div class="flex min-w-[92px] flex-col items-end justify-between gap-3">
+									<div class="inline-flex items-center overflow-hidden rounded-md border border-slate-200 bg-slate-50">
+										<button
+											type="button"
+											x-on:click="$store.cart.update(item.id, Math.max(0, item.quantity - 1))"
+											class="flex h-8 w-8 items-center justify-center text-slate-600 transition hover:bg-white hover:text-[var(--ks-primary-dark)]"
+											aria-label="Decrease quantity"
+											x-bind:disabled="$store.cart.loading"
+										>
+											<i class="fa-solid fa-minus text-[10px]"></i>
+										</button>
+
+										<span
+											class="flex h-8 min-w-9 items-center justify-center border-x border-slate-200 bg-white px-2 text-label font-black text-[var(--ks-charcoal)]"
+											x-text="item.quantity"
+										></span>
+
+										<button
+											type="button"
+											x-on:click="$store.cart.update(item.id, item.quantity + 1)"
+											class="flex h-8 w-8 items-center justify-center text-slate-600 transition hover:bg-white hover:text-[var(--ks-primary-dark)] disabled:cursor-not-allowed disabled:text-slate-300"
+											aria-label="Increase quantity"
+											x-bind:disabled="$store.cart.loading || item.quantity >= item.product.stock_quantity"
+										>
+											<i class="fa-solid fa-plus text-[10px]"></i>
+										</button>
+
+										<button
+											type="button"
+											x-on:click="$store.cart.remove(item.id)"
+											class="hover:text-white! flex h-8 w-8 items-center justify-center border-l border-slate-200 bg-red-100 text-red-400 transition hover:bg-red-500"
+											:aria-label="'Remove' + ' ' + item.product.name"
+											x-bind:disabled="$store.cart.loading"
+										>
+											<i class="fa-solid fa-trash-can text-[10px]"></i>
+										</button>
+									</div>
+
+									<div class="text-right leading-tight">
+										<p class="text-fine font-black uppercase tracking-[0.12em] text-slate-400">
+											Total
+										</p>
+
+										<p
+											class="mt-0.5 text-body font-black text-[var(--ks-primary-dark)]"
+											x-text="item.line_total_formatted"
+										></p>
+									</div>
+								</div>
+							</div>
+						</template>
+					</div>
+
+					<div
+						x-show="$store.cart.items.length === 0"
+						class="rounded-md border border-dashed border-slate-300 bg-white p-8 text-center"
+					>
+						<div class="mx-auto flex h-16 w-16 items-center justify-center rounded-md bg-amber-100 text-[var(--ks-primary-dark)]">
+							<i class="fa-solid fa-basket-shopping text-2xl"></i>
+						</div>
+
+						<h3 class="mt-5 text-2xl font-black text-[var(--ks-charcoal)]">
+							Your cart is empty
+						</h3>
+
+						<p class="mx-auto mt-3 max-w-md text-body leading-6 text-slate-600">
+							Start adding Nepali and Asian grocery essentials from the shop.
+						</p>
+
+						<div class="mt-6 flex flex-wrap justify-center gap-3">
+							<a
+								href="/kastha/shop/"
+								class="text-white! inline-flex items-center rounded-md bg-[var(--ks-primary-dark)] px-5 py-3 text-body font-black transition hover:bg-[var(--ks-primary-deep)]"
+							>
+								Browse products
+							</a>
+
+							<a
+								href="/kastha/diyo/"
+								class="inline-flex items-center rounded-md bg-amber-100 px-5 py-3 text-body font-black text-amber-900 transition hover:bg-amber-200"
+							>
+								View Diyo
+							</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="border-t border-slate-200 bg-white p-5 sm:p-6">
+					<div class="rounded-md border border-slate-200 bg-slate-50 p-4">
+						<div class="flex items-center justify-between gap-4">
+							<div>
+								<p class="text-label font-bold uppercase tracking-[0.18em] text-slate-400">
+									Cart subtotal
+								</p>
+
+								<p class="mt-1 text-body text-slate-500">
+									<span x-text="$store.cart.totalQuantity"></span>
+									<span
+										x-text="$store.cart.totalQuantity === 1 ? ' item in your basket' : ' items in your basket'"></span>
+								</p>
+							</div>
+
+							<p
+								class="text-3xl font-black text-[var(--ks-primary-dark)]"
+								x-text="$store.cart.subtotalFormatted"
+							></p>
+						</div>
+					</div>
+
+					<div class="mt-4 grid gap-3">
+						<button
+							type="button"
+							x-on:click="
+                                (async () => {
+                                    if (await $store.cart.validate()) {
+                                        window.location.href = '/kastha/checkout/';
+                                    }
+                                })()
+                            "
+							class="text-white! group inline-flex w-full items-center justify-center gap-3 rounded-md bg-[var(--ks-primary-dark)] px-5 py-4 text-sm font-black shadow-sm transition hover:bg-[var(--ks-primary-deep)] disabled:cursor-not-allowed disabled:bg-slate-300 disabled:text-slate-400"
+							x-bind:disabled="$store.cart.loading || $store.cart.items.length === 0"
+						>
+							<span>Proceed to checkout</span>
+							<i class="fa-solid fa-arrow-right text-xs transition group-hover:translate-x-1"></i>
+						</button>
+
+						<div class="grid gap-3 sm:grid-cols-2">
+							<a
+								href="/kastha/cart/"
+								class="inline-flex items-center justify-center gap-2 rounded-md border border-slate-300 bg-white px-5 py-3 text-body font-black text-slate-800 transition hover:border-[var(--ks-primary-dark)] hover:text-[var(--ks-primary-dark)]"
+							>
+								<i class="fa-solid fa-basket-shopping text-xs"></i>
+								View full cart
+							</a>
+
+							<a
+								href="/kastha/shop/"
+								class="inline-flex items-center justify-center gap-2 rounded-md border border-amber-200 bg-amber-50 px-5 py-3 text-body font-black text-amber-900 transition hover:bg-amber-100"
+							>
+								<i class="fa-solid fa-store text-xs"></i>
+								Continue shopping
+							</a>
+						</div>
+
+						<button
+							type="button"
+							x-show="$store.cart.items.length > 0"
+							x-on:click="$store.cart.clear()"
+							class="mx-auto inline-flex items-center justify-center gap-2 rounded-md px-3 py-2 text-xs font-black uppercase tracking-[0.14em] text-slate-400 transition hover:text-red-600"
+							x-bind:disabled="$store.cart.loading"
+						>
+							<i class="fa-solid fa-trash-can text-[11px]"></i>
+							Clear cart
+						</button>
+					</div>
+
+					<p class="mt-3 text-center text-label leading-5 text-slate-500">
+						Delivery, pickup, and final pricing will be confirmed during checkout.
+					</p>
+				</div>
+			</div>
+		</aside>
+	</div>
+	<div
+	x-data="{ visible: false }"
+	x-init="visible = window.scrollY > 500"
+	x-on:scroll.window.throttle.150ms="visible = window.scrollY > 500"
+	x-cloak
+>
+	<button
+		type="button"
+		x-show="visible"
+		x-transition:enter="ks-motion-enter"
+		x-transition:enter-start="translate-y-4 opacity-0"
+		x-transition:enter-end="translate-y-0 opacity-100"
+		x-transition:leave="ks-motion-leave"
+		x-transition:leave-start="translate-y-0 opacity-100"
+		x-transition:leave-end="translate-y-4 opacity-0"
+		x-on:click="window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' })"
+		aria-label="Back to top"
+		title="Back to top"
+		class="ks-motion-panel ks-press text-white! z-70 fixed bottom-5 right-5 inline-flex h-12 w-12 items-center justify-center rounded-full bg-[var(--ks-primary-dark)] text-body font-black shadow-2xl ring-1 ring-white/20 transition hover:bg-[var(--ks-primary-deep)] focus:outline-none focus:ring-2 focus:ring-[var(--ks-primary)] focus:ring-offset-2 sm:right-8"
+	>
+		<i class="fa-solid fa-arrow-up text-sm"></i>
+	</button>
+</div>
+	
+<!-- Livewire Scripts -->
+
+</body>
+
+</html>
