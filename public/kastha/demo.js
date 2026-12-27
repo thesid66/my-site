@@ -94,7 +94,7 @@ const prefix=document.documentElement.lang==='pt'?'/kastha/pt/':'/kastha/';
 function preview(){alert(prefix.includes('/pt/')?'Demonstração. Os dados não são enviados.':'Interface demo. No data is submitted.')}
 document.addEventListener('submit',e=>{
  e.preventDefault()
- if(e.target.dataset.shop)location.assign(prefix+'shop/')
+ if(e.target.dataset.exit)location.assign(prefix);else if(e.target.dataset.shop)location.assign(prefix+'shop/')
  else preview()
 },true)
 document.addEventListener('alpine:init',()=>{
@@ -104,3 +104,7 @@ document.addEventListener('alpine:init',()=>{
  items:[{id:1,quantity:1,unit_price_formatted:'€2.75',line_total_formatted:'€2.75',product:{name:'Everest Garam Masala 100g',brand:'Everest',size:'100g',stock_quantity:140,url:prefix+'product/everest-garam-masala-100g/',image_url:'/kastha/storage/products/product-placeholder.svg'}}],
  totalQuantity:1,subtotalFormatted:'€2.75',validate(){return true},add(){location.assign(prefix+'cart/')},update:preview,remove:preview,clear:preview})
 })
+
+const demoNavigation = document.createElement('script')
+demoNavigation.src = '/kastha/preview.js'
+document.head.append(demoNavigation)

@@ -1,0 +1,542 @@
+<!DOCTYPE html><html lang="en"><head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Order receipt - KTM-1001</title>
+
+	<style>
+		:root {
+			--ks-maroon: #7c1f1f;
+			--ks-maroon-dark: #5f1717;
+			--ks-ink: #111827;
+			--ks-muted: #6b7280;
+			--ks-border: #e5e7eb;
+			--ks-soft: #f9fafb;
+			--ks-white: #ffffff;
+			--ks-success: #166534;
+			--ks-success-bg: #f0fdf4;
+			--ks-success-border: #bbf7d0;
+			--ks-warning: #92400e;
+			--ks-warning-bg: #fffbeb;
+			--ks-warning-border: #fde68a;
+			--ks-danger: #991b1b;
+			--ks-danger-bg: #fef2f2;
+			--ks-danger-border: #fecaca;
+			--ks-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+		}
+
+		* {
+			box-sizing: border-box;
+		}
+
+		body {
+			margin: 0;
+			background: #f3f4f6;
+			color: var(--ks-ink);
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 14px;
+			line-height: 1.5;
+		}
+
+		.receipt-shell {
+			max-width: 960px;
+			margin: 24px auto;
+			padding: 0 16px;
+		}
+
+		.actions {
+			display: flex;
+			justify-content: flex-end;
+			gap: 10px;
+			margin-bottom: 16px;
+		}
+
+		.btn {
+			border: 0;
+			border-radius: 10px;
+			background: var(--ks-maroon);
+			color: var(--ks-white);
+			cursor: pointer;
+			font-weight: 700;
+			padding: 10px 16px;
+		}
+
+		.btn:hover {
+			background: var(--ks-maroon-dark);
+		}
+
+		.receipt-card {
+			background: var(--ks-white);
+			border: 1px solid var(--ks-border);
+			border-radius: 16px;
+			box-shadow: var(--ks-shadow);
+			overflow: hidden;
+		}
+
+		.receipt-header {
+			display: flex;
+			justify-content: space-between;
+			gap: 24px;
+			padding: 32px;
+			border-bottom: 1px solid var(--ks-border);
+		}
+
+		.brand {
+			display: flex;
+			align-items: flex-start;
+			gap: 16px;
+			flex-direction: column;
+		}
+
+		.brand-logo {
+			width: 250px;
+			height: auto;
+			object-fit: contain;
+			background: var(--ks-white);
+		}
+
+		.brand-name {
+			margin: 0 0 6px;
+			color: var(--ks-maroon);
+			font-size: 24px;
+			line-height: 1.2;
+		}
+
+		.business-line {
+			color: var(--ks-muted);
+			font-size: 13px;
+		}
+
+		.receipt-title {
+			text-align: right;
+			min-width: 220px;
+		}
+
+		.receipt-title h2 {
+			margin: 0;
+			font-size: 28px;
+			text-transform: uppercase;
+			letter-spacing: 0.08em;
+		}
+
+		.receipt-number {
+			margin-top: 4px;
+			color: var(--ks-muted);
+			font-weight: 700;
+		}
+
+		.badge {
+			display: inline-block;
+			margin-top: 10px;
+			padding: 5px 11px;
+			border-radius: 999px;
+			background: var(--ks-soft);
+			border: 1px solid var(--ks-border);
+			font-size: 12px;
+			font-weight: 800;
+		}
+
+		.badge-paid {
+			color: var(--ks-success);
+			background: var(--ks-success-bg);
+			border-color: var(--ks-success-border);
+		}
+
+		.badge-pending,
+		.badge-processing {
+			color: var(--ks-warning);
+			background: var(--ks-warning-bg);
+			border-color: var(--ks-warning-border);
+		}
+
+		.badge-failed {
+			color: var(--ks-danger);
+			background: var(--ks-danger-bg);
+			border-color: var(--ks-danger-border);
+		}
+
+		.badge-cancelled,
+		.badge-refunded {
+			color: var(--ks-muted);
+			background: var(--ks-soft);
+			border-color: var(--ks-border);
+		}
+
+		.badge-default {
+			color: var(--ks-muted);
+			background: var(--ks-soft);
+			border-color: var(--ks-border);
+		}
+
+		.receipt-body {
+			padding: 32px;
+		}
+
+		.grid {
+			display: grid;
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 20px;
+			margin-bottom: 20px;
+		}
+
+		.panel {
+			border: 1px solid var(--ks-border);
+			border-radius: 12px;
+			padding: 18px;
+			background: var(--ks-white);
+		}
+
+		.panel h3 {
+			margin: 0 0 12px;
+			font-size: 13px;
+			text-transform: uppercase;
+			letter-spacing: 0.08em;
+			color: var(--ks-maroon);
+		}
+
+		.detail-row {
+			display: flex;
+			justify-content: space-between;
+			gap: 16px;
+			border-bottom: 1px dashed var(--ks-border);
+			padding: 7px 0;
+		}
+
+		.detail-row:last-child {
+			border-bottom: 0;
+		}
+
+		.detail-label {
+			color: var(--ks-muted);
+		}
+
+		.detail-value {
+			font-weight: 700;
+			text-align: right;
+			word-break: break-word;
+		}
+
+		table {
+			width: 100%;
+			border-collapse: collapse;
+			margin-top: 20px;
+			border: 1px solid var(--ks-border);
+			border-radius: 12px;
+			overflow: hidden;
+		}
+
+		th {
+			background: var(--ks-maroon);
+			color: var(--ks-white);
+			text-align: left;
+			padding: 12px;
+			font-size: 12px;
+			text-transform: uppercase;
+			letter-spacing: 0.06em;
+		}
+
+		td {
+			padding: 12px;
+			border-bottom: 1px solid var(--ks-border);
+			vertical-align: top;
+		}
+
+		tbody tr:last-child td {
+			border-bottom: 0;
+		}
+
+		.text-right {
+			text-align: right;
+		}
+
+		.text-center {
+			text-align: center;
+		}
+
+		.product-name {
+			font-weight: 700;
+		}
+
+		.product-meta {
+			margin-top: 3px;
+			font-size: 12px;
+			color: var(--ks-muted);
+		}
+
+		.totals {
+			margin-left: auto;
+			margin-top: 24px;
+			width: 340px;
+			border: 1px solid var(--ks-border);
+			border-radius: 12px;
+			overflow: hidden;
+		}
+
+		.total-row {
+			display: flex;
+			justify-content: space-between;
+			gap: 16px;
+			padding: 12px 16px;
+			border-bottom: 1px solid var(--ks-border);
+		}
+
+		.total-row:last-child {
+			border-bottom: 0;
+		}
+
+		.total-final {
+			background: var(--ks-maroon);
+			color: var(--ks-white);
+			font-size: 18px;
+			font-weight: 800;
+		}
+
+		.note {
+			margin-top: 24px;
+			padding: 16px;
+			border-radius: 12px;
+			background: var(--ks-soft);
+			border: 1px solid var(--ks-border);
+			color: var(--ks-muted);
+		}
+
+		.note strong {
+			color: var(--ks-ink);
+		}
+
+		.footer-note {
+			margin-top: 28px;
+			text-align: center;
+			color: var(--ks-muted);
+			font-size: 12px;
+		}
+
+		@media (max-width: 720px) {
+			.receipt-header {
+				flex-direction: column;
+			}
+
+			.receipt-title {
+				text-align: left;
+			}
+
+			.grid {
+				grid-template-columns: 1fr;
+			}
+
+			.totals {
+				width: 100%;
+			}
+
+			table {
+				font-size: 12px;
+			}
+
+			th,
+			td {
+				padding: 10px 8px;
+			}
+		}
+
+		@media print {
+			body {
+				background: var(--ks-white);
+			}
+
+			.receipt-shell {
+				margin: 0;
+				max-width: none;
+				padding: 0;
+			}
+
+			.receipt-card {
+				border: 0;
+				border-radius: 0;
+				box-shadow: none;
+			}
+
+			.actions {
+				display: none;
+			}
+
+			.receipt-header,
+			.receipt-body {
+				padding: 24px 0;
+			}
+
+			@page {
+				margin: 14mm;
+			}
+		}
+	</style>
+<meta name="robots" content="noindex,nofollow"><meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'; object-src 'none'"><script defer src="/kastha/preview.js"></script></head>
+
+<body>
+	<div class="receipt-shell">
+		<div class="actions">
+			<button class="btn" type="button">
+				Print receipt
+			</button>
+		</div>
+
+		<div class="receipt-card">
+			<header class="receipt-header">
+				<div class="brand">
+					
+					<div>
+						<h1 class="brand-name">
+							Kasthamandap Demo
+						</h1>
+
+													<div class="business-line">12 Rua Exemplo, 1000-000 Lisboa, Portugal</div>
+													<div class="business-line">Phone: +351 000 000 000</div>
+													<div class="business-line">Email: store@example.com</div>
+											</div>
+				</div>
+
+				<div class="receipt-title">
+					<h2>Customer order receipt</h2>
+
+					<div class="receipt-number">
+						KTM-1001
+					</div>
+
+					<span class="badge badge-paid">
+						Paid
+					</span>
+				</div>
+			</header>
+
+			<main class="receipt-body">
+				<div class="grid">
+					<section class="panel">
+						<h3>Customer details</h3>
+
+						<div class="detail-row">
+							<span class="detail-label">Name</span>
+							<span class="detail-value">Nina Silva</span>
+						</div>
+
+						<div class="detail-row">
+							<span class="detail-label">Email</span>
+							<span class="detail-value">nina-silva@example.com</span>
+						</div>
+
+						<div class="detail-row">
+							<span class="detail-label">Phone</span>
+							<span class="detail-value">+351 000 000 001</span>
+						</div>
+					</section>
+
+					<section class="panel">
+						<h3>Order details</h3>
+
+						<div class="detail-row">
+							<span class="detail-label">Date</span>
+							<span class="detail-value">22 Dec 2026, 04:36 AM</span>
+						</div>
+
+						<div class="detail-row">
+							<span class="detail-label">Order status</span>
+							<span class="detail-value">Completed</span>
+						</div>
+
+													<div class="detail-row">
+								<span class="detail-label">Payment method</span>
+								<span class="detail-value">Stripe</span>
+							</div>
+						
+						<div class="detail-row">
+							<span class="detail-label">Payment status</span>
+							<span class="detail-value">Paid</span>
+						</div>
+
+						<div class="detail-row">
+							<span class="detail-label">Fulfilment</span>
+							<span class="detail-value">Delivery</span>
+						</div>
+					</section>
+				</div>
+
+				<section class="panel">
+					<h3>Fulfilment details</h3>
+
+											<div class="detail-row">
+							<span class="detail-label">Delivery address</span>
+							<span class="detail-value">24 Rua Modelo, Lisboa, 1000-000, Portugal</span>
+						</div>
+
+						
+													<div class="detail-row">
+								<span class="detail-label">Delivery note</span>
+								<span class="detail-value">Delivery fee is calculated based on your delivery location.</span>
+							</div>
+															</section>
+
+				<table>
+					<thead>
+						<tr>
+							<th>Product</th>
+							<th class="text-center">Qty</th>
+							<th class="text-right">Unit price</th>
+							<th class="text-right">Line total</th>
+						</tr>
+					</thead>
+
+					<tbody>
+													<tr>
+								<td>
+									<div class="product-name">Diyo Basmati Rice 5kg</div>
+
+									<div class="product-meta">
+										Diyo · 5kg · SKU: DIYO-RICE-5KG
+									</div>
+								</td>
+
+								<td class="text-center">
+									2
+								</td>
+
+								<td class="text-right">
+									€16.99
+								</td>
+
+								<td class="text-right">
+									€33.98
+								</td>
+							</tr>
+											</tbody>
+				</table>
+
+				<section class="totals">
+					<div class="total-row">
+						<span>Subtotal</span>
+						<strong>€33.98</strong>
+					</div>
+
+					
+					
+					<div class="total-row">
+						<span>Delivery fee</span>
+						<strong>Free delivery</strong>
+					</div>
+					<div class="total-row total-final">
+						<span>Total</span>
+						<span>€33.98</span>
+					</div>
+				</section>
+
+				
+				<section class="note">
+					Demo receipt only
+				</section>
+
+				<div class="footer-note">
+					Generated on 27 Dec 2026, 04:37 AM
+				</div>
+			</main>
+		</div>
+	</div>
+
+
+
+</body></html>
